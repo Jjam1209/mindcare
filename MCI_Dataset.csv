@@ -1,0 +1,852 @@
+﻿Jantina,Umur,5 years,Status_Perkahwinan,Tahun_Pendidikan,Taraf_Pendidikan,Status_Merokok,Alcohol_Consumption,Household_Income,Hypertension,Hyperlipidemia,Diabetes,BMI,GDS,IADL,ADL,Socialactivity,Physical_Activity_Senaman,MIND_Diet_Score
+Lelaki,75,MCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,1000,Tidak,Tidak,Tidak,24.45,0,14,6,Kerap,Kerap,7.5
+Perempuan,83,MCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,600,Tidak,Tidak,Tidak,23.48,2,14,6,Kerap,Tidak pernah,6
+Lelaki,75,NoMCI,Berkahwin,1,Sekolah Rendah,Merokok,Tidak,1200,Tidak,Tidak,Tidak,25.84,1,14,6,Kerap,Kerap,7.5
+Perempuan,76,MCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,100,Ya,Ya,Ya,24.4,6,14,6,Kerap,Kerap,8
+Perempuan,74,MCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,400,Ya,Ya,Ya,30.33,1,13,6,Kerap,Kerap,6.5
+Lelaki,74,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,900,Tidak,Tidak,Tidak,21.91,2,14,6,Kerap,Tidak pernah,6
+Perempuan,78,NoMCI,Balu/Duda,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,150,Tidak,Tidak,Tidak,19.63,0,14,6,Kerap,Kadang-kadang,7
+Perempuan,74,MCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,1000,Tidak,Ya,Tidak,21.47,10,14,6,Kerap,Kerap,6.5
+Lelaki,76,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Merokok,Tidak,950,Ya,Tidak,Ya,24.88,1,14,6,Kerap,Kerap,7
+Perempuan,81,NoMCI,Bercerai/Berpisah,2,Sekolah Rendah,Tidak merokok,Tidak,500,Ya,Tidak,Ya,23.66,1,13,6,Kadang-kadang,Kadang-kadang,5.5
+Perempuan,87,NoMCI,Berkahwin,16,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Ya,4000,Tidak,Tidak,Tidak,19.63,0,14,6,Kerap,Kerap,7.5
+Perempuan,79,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,400,Tidak,Tidak,Tidak,27.43,2,11,6,Kerap,Tidak pernah,6.5
+Lelaki,87,NoMCI,Berkahwin,16,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Tidak,15000,Tidak,Tidak,Tidak,23.23,0,14,6,Kerap,Kerap,9.5
+Perempuan,85,MCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,200,Ya,Ya,Tidak,24.11,2,13,6,Kadang-kadang,Tidak pernah,6.5
+Perempuan,80,MCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,500,Tidak,Tidak,Tidak,27.54,3,14,6,Kerap,Tidak pernah,6
+Perempuan,73,NoMCI,Balu/Duda,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,4500,Tidak,Tidak,Tidak,21.33,0,14,6,Kerap,Tidak pernah,5.5
+Lelaki,77,NoMCI,Berkahwin,4,Sekolah Rendah,Merokok,Tidak,300,Tidak,Tidak,Tidak,25.1,0,12,6,Kerap,Tidak pernah,8
+Perempuan,73,NoMCI,Berkahwin,4,Sekolah Rendah,Tidak merokok,Tidak,0,Ya,Tidak,Tidak,26.84,0,13,6,Kerap,Kerap,6.5
+Perempuan,84,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,100,Ya,Tidak,Tidak,26.22,4,9,6,Kerap,Tidak pernah,6.5
+Perempuan,76,NoMCI,Berkahwin,12,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,400,Tidak,Tidak,Tidak,28.94,3,14,6,Kerap,Kerap,5.5
+Perempuan,79,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,600,Tidak,Ya,Tidak,20.46,0,14,6,Kerap,Kerap,6
+Lelaki,77,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Ya,1000,Ya,Tidak,Tidak,23.11,4,13,6,Kerap,Tidak pernah,8
+Perempuan,74,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,1800,Tidak,Tidak,Tidak,22.54,4,14,6,Kerap,Kerap,6.5
+Perempuan,75,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,5700,Tidak,Ya,Tidak,26.66,0,14,6,Kerap,Kerap,4.5
+Perempuan,75,NoMCI,Berkahwin,14,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Tidak,300,Tidak,Tidak,Tidak,28.3,2,14,6,Kerap,Kerap,5.5
+Lelaki,79,MCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1000,Ya,Tidak,Ya,25.44,1,14,6,Kerap,Kerap,9
+Lelaki,73,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,100,Tidak,Tidak,Tidak,28.01,1,14,6,Kerap,Kerap,8
+Lelaki,81,NoMCI,Berkahwin,2,Sekolah Rendah,Merokok,Tidak,1300,Ya,Tidak,Tidak,17.02,3,14,6,Kerap,Tidak pernah,6.5
+Perempuan,76,NoMCI,Balu/Duda,7,Sekolah Rendah,Tidak merokok,Tidak,350,Ya,Ya,Ya,30.13,3,14,6,Kerap,Tidak pernah,7.5
+Perempuan,79,MCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,4000,Tidak,Tidak,Tidak,24.84,3,14,6,Kerap,Kerap,8
+Perempuan,75,NoMCI,Balu/Duda,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,2060,Tidak,Tidak,Tidak,27.96,2,14,6,Kerap,Kerap,7
+Lelaki,83,MCI,Berkahwin,3,Sekolah Rendah,Tidak merokok,Tidak,300,Tidak,Tidak,Tidak,24.36,3,13,6,Kerap,Kerap,9
+Perempuan,82,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,2000,Tidak,Tidak,Tidak,20.5,0,14,6,Kerap,Tidak pernah,7
+Lelaki,76,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,500,Tidak,Tidak,Tidak,30.01,2,13,6,Kerap,Kerap,5.5
+Lelaki,79,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,150,Tidak,Tidak,Ya,25.56,2,14,6,Kerap,Tidak pernah,8
+Lelaki,76,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Merokok,Tidak,400,Ya,Tidak,Ya,29.42,5,13,6,Kerap,Kerap,6.5
+Perempuan,75,NoMCI,Berkahwin,3,Sekolah Rendah,Tidak merokok,Tidak,2500,Ya,Tidak,Ya,23.46,0,10,6,Kerap,Tidak pernah,5
+Perempuan,75,MCI,Balu/Duda,9,Sekolah Menengah/PMR/SPM,Merokok,Tidak,700,Ya,Ya,Ya,23.65,1,14,6,Kerap,Kadang-kadang,7
+Lelaki,89,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,700,Tidak,Tidak,Tidak,20.56,4,14,6,Kerap,Tidak pernah,4.5
+Perempuan,82,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,200,Tidak,Tidak,Tidak,24.58,4,13,6,Kerap,Tidak pernah,7.5
+Lelaki,80,MCI,Berkahwin,16,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Tidak,3000,Tidak,Ya,Tidak,28.1,0,14,6,Kerap,Tidak pernah,6
+Perempuan,73,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,50,Ya,Tidak,Tidak,28.78,5,12,6,Kerap,Tidak pernah,6.5
+Lelaki,80,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,2000,Tidak,Tidak,Tidak,20.23,3,14,6,Kadang-kadang,Tidak pernah,6
+Perempuan,76,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,800,Ya,Tidak,Tidak,20.56,0,11,6,Kerap,Tidak pernah,8.5
+Lelaki,87,NoMCI,Berkahwin,13,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Tidak,400,Tidak,Tidak,Tidak,28.36,1,14,6,Kerap,Kerap,5.5
+Perempuan,82,NoMCI,Balu/Duda,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,200,Tidak,Tidak,Tidak,24.09,3,9,6,Kerap,Kerap,6.5
+Lelaki,84,NoMCI,Berkahwin,12,Sekolah Menengah/PMR/SPM,Merokok,Tidak,5750,Tidak,Tidak,Tidak,24.58,0,14,6,Kerap,Kerap,4.5
+Perempuan,77,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Ya,1500,Tidak,Tidak,Tidak,27.38,3,14,6,Kerap,Tidak pernah,7
+Perempuan,72,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,200,Tidak,Tidak,Tidak,29.77,2,14,6,Kerap,Tidak pernah,4.5
+Perempuan,77,NoMCI,Bercerai/Berpisah,6,Sekolah Rendah,Merokok,Tidak,500,Tidak,Tidak,Tidak,28.89,3,14,6,Kerap,Kerap,6
+Perempuan,80,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,1800,Tidak,Tidak,Tidak,25.37,5,13,6,Kerap,Kerap,5.5
+Lelaki,88,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,200,Tidak,Tidak,Tidak,27.62,1,14,6,Kerap,Kerap,7
+Perempuan,82,NoMCI,Balu/Duda,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,2500,Tidak,Tidak,Tidak,26.37,0,14,6,Kerap,Kerap,5.5
+Perempuan,72,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,2000,Tidak,Tidak,Tidak,25.49,1,14,6,Kerap,Kerap,8.5
+Perempuan,74,MCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,700,Tidak,Tidak,Tidak,26.93,1,14,6,Kerap,Tidak pernah,8.5
+Perempuan,73,MCI,Berkahwin,5,Sekolah Rendah,Tidak merokok,Tidak,3000,Tidak,Tidak,Tidak,33.43,3,9,6,Kerap,Tidak pernah,8
+Perempuan,73,NoMCI,Balu/Duda,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1000,Tidak,Tidak,Tidak,22.79,6,9,6,Kerap,Tidak pernah,6
+Perempuan,76,NoMCI,Berkahwin,3,Sekolah Rendah,Tidak merokok,Tidak,100,Tidak,Tidak,Tidak,22.58,4,14,6,Kerap,Kerap,8.5
+Lelaki,85,NoMCI,Berkahwin,5,Sekolah Rendah,Tidak merokok,Tidak,850,Ya,Tidak,Ya,22.95,4,12,6,Kerap,Kerap,5
+Perempuan,87,NoMCI,Balu/Duda,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,42,Ya,Tidak,Ya,22.44,2,11,6,Kerap,Tidak pernah,6.5
+Perempuan,83,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1000,Tidak,Tidak,Tidak,23.45,4,14,6,Kerap,Tidak pernah,9.5
+Perempuan,73,NoMCI,Bercerai/Berpisah,0,Tidak Bersekolah,Tidak merokok,Tidak,650,Tidak,Tidak,Tidak,29.53,4,12,6,Kerap,Tidak pernah,7.5
+Lelaki,75,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,600,Tidak,Tidak,Tidak,27.33,2,13,6,Kerap,Tidak pernah,5.5
+Lelaki,88,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1500,Tidak,Tidak,Tidak,22.1,0,13,6,Kerap,Tidak pernah,7.5
+Perempuan,76,NoMCI,Balu/Duda,1,Sekolah Rendah,Tidak merokok,Tidak,500,Tidak,Tidak,Tidak,26.98,4,14,6,Kerap,Tidak pernah,7
+Lelaki,78,MCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Merokok,Tidak,500,Tidak,Tidak,Tidak,18.17,1,9,6,Kerap,Tidak pernah,5.5
+Perempuan,82,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,500,Tidak,Tidak,Tidak,21.2,0,14,6,Kerap,Tidak pernah,8.5
+Lelaki,74,NoMCI,Berkahwin,1,Sekolah Rendah,Tidak merokok,Tidak,500,Tidak,Ya,Tidak,23.91,3,14,6,Kerap,Tidak pernah,7
+Lelaki,73,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,500,Tidak,Tidak,Tidak,26.37,0,14,6,Kerap,Kerap,5
+Lelaki,87,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,600,Tidak,Ya,Tidak,21.19,1,14,6,Kerap,Kerap,5.5
+Lelaki,82,NoMCI,Berkahwin,1,Sekolah Rendah,Tidak merokok,Tidak,500,Ya,Tidak,Tidak,24.57,1,13,6,Kerap,Tidak pernah,5
+Perempuan,78,NoMCI,Balu/Duda,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1500,Tidak,Tidak,Tidak,21.57,1,14,6,Kerap,Kerap,7.5
+Lelaki,78,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,3000,Tidak,Tidak,Tidak,19.51,0,14,6,Kerap,Tidak pernah,8.5
+Lelaki,83,NoMCI,Berkahwin,2,Sekolah Rendah,Merokok,Tidak,600,Ya,Tidak,Tidak,28.43,1,14,6,Kerap,Kerap,6.5
+Lelaki,87,NoMCI,Berkahwin,5,Sekolah Rendah,Tidak merokok,Tidak,3500,Tidak,Tidak,Tidak,21.23,2,14,6,Kerap,Tidak pernah,6.5
+Perempuan,76,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,20000,Tidak,Tidak,Tidak,27.92,1,14,6,Kerap,Tidak pernah,6.5
+Lelaki,80,NoMCI,Berkahwin,10,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,350,Ya,Tidak,Ya,21.88,1,14,6,Kerap,Kerap,8
+Perempuan,85,NoMCI,Balu/Duda,15,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Tidak,2000,Tidak,Tidak,Tidak,23.87,0,14,6,Kerap,Kerap,5.5
+Lelaki,75,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,300,Tidak,Ya,Tidak,30.08,2,14,6,Kerap,Kerap,5
+Lelaki,85,NoMCI,Berkahwin,3,Sekolah Rendah,Tidak merokok,Tidak,2500,Tidak,Tidak,Tidak,22.39,0,14,6,Kerap,Kerap,4
+Lelaki,86,NoMCI,Balu/Duda,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Ya,1700,Tidak,Tidak,Tidak,25.71,3,14,6,Kerap,Kerap,5.5
+Lelaki,79,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,800,Tidak,Tidak,Tidak,21.66,4,14,6,Kerap,Kerap,5.5
+Lelaki,85,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1200,Tidak,Tidak,Tidak,19.77,0,14,6,Kerap,Tidak pernah,6.5
+Lelaki,74,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Ya,300,Ya,Tidak,Tidak,23.03,1,10,6,Kerap,Kadang-kadang,7.5
+Lelaki,90,NoMCI,Berkahwin,0,Tidak Bersekolah,Merokok,Tidak,200,Ya,Ya,Tidak,21.99,2,9,6,Kadang-kadang,Tidak pernah,6.5
+Perempuan,87,NoMCI,Berkahwin,13,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Tidak,2300,Tidak,Ya,Tidak,33.53,0,14,6,Kerap,Kerap,6.5
+Perempuan,76,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,300,Ya,Ya,Tidak,24.42,5,14,6,Kerap,Tidak pernah,6
+Lelaki,81,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,2000,Tidak,Ya,Tidak,20.86,1,14,6,Kerap,Kerap,5.5
+Perempuan,75,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1000,Tidak,Ya,Ya,23.7,1,12,6,Kerap,Kadang-kadang,6
+Lelaki,74,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,400,Ya,Tidak,Tidak,23.94,3,13,6,Kerap,Kerap,9.5
+Perempuan,82,NoMCI,Berkahwin,16,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Tidak,3300,Tidak,Ya,Tidak,22,1,14,6,Kerap,Kerap,7
+Lelaki,84,NoMCI,Berkahwin,13,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Tidak,5500,Tidak,Tidak,Tidak,23.07,3,14,6,Kerap,Kerap,5
+Lelaki,73,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,800,Tidak,Tidak,Tidak,25.66,0,14,6,Kerap,Kerap,7.5
+Lelaki,79,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,100,Tidak,Tidak,Tidak,19.88,0,11,6,Kerap,Tidak pernah,7.5
+Perempuan,83,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1000,Tidak,Tidak,Tidak,20.04,2,14,6,Kerap,Tidak pernah,8
+Perempuan,78,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,1000,Ya,Tidak,Tidak,18.72,3,12,6,Kerap,Kerap,8
+Perempuan,84,NoMCI,Berkahwin,5,Sekolah Rendah,Tidak merokok,Tidak,1000,Ya,Ya,Tidak,27.83,0,14,6,Kadang-kadang,Tidak pernah,8
+Perempuan,74,NoMCI,Berkahwin,13,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Tidak,2400,Tidak,Tidak,Tidak,24.57,1,14,6,Kerap,Tidak pernah,5
+Lelaki,79,MCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1000,Tidak,Tidak,Tidak,27.06,3,14,6,Kadang-kadang,Kerap,8.5
+Perempuan,72,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Ya,300,Tidak,Ya,Tidak,20.66,9,14,6,Kerap,Tidak pernah,6.5
+Lelaki,82,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Merokok,Tidak,2200,Tidak,Tidak,Tidak,23.72,0,14,6,Kerap,Kerap,3
+Lelaki,79,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,150,Tidak,Tidak,Tidak,28.64,4,11,5,Kerap,Tidak pernah,5.5
+Lelaki,71,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Merokok,Tidak,5000,Tidak,Tidak,Tidak,22.56,1,14,6,Kerap,Tidak pernah,5.5
+Perempuan,72,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,3000,Ya,Ya,Tidak,24.97,2,14,6,Kerap,Kadang-kadang,6
+Lelaki,84,MCI,Berkahwin,3,Sekolah Rendah,Merokok,Tidak,200,Tidak,Tidak,Tidak,28.69,3,14,6,Kerap,Tidak pernah,8.5
+Lelaki,73,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Merokok,Tidak,560,Tidak,Tidak,Tidak,25.57,2,9,6,Kerap,Tidak pernah,5.5
+Lelaki,86,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,3500,Ya,Ya,Ya,24.16,6,12,6,Kerap,Tidak pernah,9.5
+Perempuan,76,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,500,Ya,Ya,Ya,32.9,6,14,6,Kerap,Tidak pernah,7.5
+Lelaki,82,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,2000,Tidak,Ya,Tidak,21.36,3,13,6,Kerap,Tidak pernah,7
+Lelaki,84,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,100,Tidak,Ya,Tidak,25.32,3,14,6,Kerap,Tidak pernah,6.5
+Perempuan,88,NoMCI,Berkahwin,3,Sekolah Rendah,Tidak merokok,Tidak,500,Ya,Tidak,Tidak,21.43,2,14,6,Kerap,Tidak pernah,6.5
+Perempuan,76,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,300,Tidak,Ya,Tidak,26.35,3,11,6,Kerap,Kerap,7.5
+Lelaki,86,MCI,Berkahwin,4,Sekolah Rendah,Merokok,Tidak,150,Ya,Ya,Tidak,25.48,2,13,6,Kerap,Tidak pernah,4.5
+Perempuan,84,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,3000,Ya,Ya,Tidak,24.1,2,14,6,Kerap,Tidak pernah,7
+Lelaki,82,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,150,Tidak,Tidak,Tidak,29.1,1,12,6,Kerap,Tidak pernah,7.5
+Lelaki,80,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,400,Tidak,Tidak,Tidak,32.55,1,14,6,Kerap,Tidak pernah,6.5
+Lelaki,73,NoMCI,Bujang,6,Sekolah Rendah,Tidak merokok,Tidak,2500,Tidak,Tidak,Tidak,28.11,1,13,6,Kerap,Kerap,8.5
+Lelaki,75,NoMCI,Berkahwin,16,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Tidak,4000,Tidak,Ya,Tidak,21.62,2,14,6,Kerap,Kadang-kadang,8
+Perempuan,77,MCI,Balu/Duda,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,500,Tidak,Tidak,Tidak,27.8,2,14,6,Kerap,Kadang-kadang,3
+Lelaki,78,NoMCI,Berkahwin,3,Sekolah Rendah,Merokok,Tidak,440,Ya,Tidak,Ya,20.5,3,14,6,Kerap,Kerap,7
+Lelaki,85,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,400,Tidak,Tidak,Tidak,26.42,2,14,6,Kerap,Tidak pernah,7.5
+Lelaki,79,NoMCI,Berkahwin,3,Sekolah Rendah,Merokok,Tidak,2000,Ya,Ya,Tidak,24.24,2,14,4,Kerap,Kerap,6.5
+Lelaki,78,NoMCI,Berkahwin,4,Sekolah Rendah,Merokok,Tidak,400,Ya,Ya,Tidak,26.61,3,12,6,Kerap,Kerap,4.5
+Lelaki,84,NoMCI,Berkahwin,1,Sekolah Rendah,Tidak merokok,Tidak,200,Ya,Tidak,Tidak,24.46,4,12,6,Kerap,Tidak pernah,7.5
+Perempuan,85,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,2000,Tidak,Tidak,Tidak,27.6,1,14,6,Kerap,Tidak pernah,4.5
+Perempuan,81,NoMCI,Berkahwin,5,Sekolah Rendah,Tidak merokok,Tidak,1800,Tidak,Tidak,Tidak,26.88,2,10,6,Kadang-kadang,Tidak pernah,7.5
+Perempuan,93,NoMCI,Balu/Duda,11,Sekolah Menengah/PMR/SPM,Merokok,Ya,800,Tidak,Ya,Tidak,25.87,6,14,5,Kerap,Kerap,6
+Perempuan,84,MCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1400,Tidak,Tidak,Tidak,26.44,3,14,6,Kerap,Tidak pernah,8
+Lelaki,85,MCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,820,Ya,Ya,Tidak,19.52,2,12,6,Kerap,Kerap,7
+Perempuan,72,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,2300,Tidak,Tidak,Tidak,24.8,2,14,6,Kerap,Tidak pernah,8.5
+Lelaki,76,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,400,Ya,Tidak,Tidak,24.21,4,13,6,Kerap,Kerap,7
+Lelaki,81,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,600,Tidak,Tidak,Tidak,22.9,1,12,6,Kerap,Kerap,6
+Perempuan,72,NoMCI,Balu/Duda,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1600,Tidak,Tidak,Tidak,33.86,2,14,6,Kerap,Kerap,7
+Lelaki,73,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Merokok,Tidak,1000,Ya,Ya,Ya,29.18,4,13,6,Kerap,Tidak pernah,7.5
+Lelaki,74,NoMCI,Berkahwin,3,Sekolah Rendah,Merokok,Tidak,400,Tidak,Tidak,Ya,26.04,1,12,6,Kerap,Kerap,8
+Perempuan,72,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,1000,Tidak,Tidak,Tidak,33.47,0,14,6,Kerap,Kerap,6.5
+Lelaki,83,MCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,500,Ya,Tidak,Tidak,27.05,3,14,6,Kerap,Kerap,7.5
+Perempuan,78,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,1000,Tidak,Tidak,Tidak,24.57,3,11,6,Kerap,Tidak pernah,5
+Lelaki,87,NoMCI,Balu/Duda,6,Sekolah Rendah,Merokok,Tidak,820,Tidak,Tidak,Tidak,20.32,1,11,6,Kerap,Tidak pernah,5.5
+Lelaki,78,MCI,Berkahwin,3,Sekolah Rendah,Tidak merokok,Tidak,300,Ya,Tidak,Tidak,29.9,4,13,6,Kerap,Kerap,9
+Lelaki,82,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,500,Tidak,Tidak,Tidak,28.04,1,14,6,Kadang-kadang,Tidak pernah,8.5
+Lelaki,77,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Ya,2100,Ya,Tidak,Ya,24.78,3,14,6,Kadang-kadang,Tidak pernah,7.5
+Lelaki,79,NoMCI,Berkahwin,4,Sekolah Rendah,Merokok,Tidak,100,Ya,Tidak,Tidak,24.96,2,14,6,Kerap,Kadang-kadang,8
+Perempuan,78,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,3500,Ya,Tidak,Tidak,25.96,2,13,6,Kerap,Kadang-kadang,5.5
+Lelaki,72,NoMCI,Berkahwin,0,Tidak Bersekolah,Merokok,Tidak,400,Tidak,Tidak,Tidak,20.51,4,14,6,Kerap,Tidak pernah,5
+Lelaki,78,MCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,400,Tidak,Tidak,Tidak,24.09,4,11,6,Kerap,Kerap,6
+Lelaki,85,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,3000,Ya,Ya,Tidak,27.21,3,11,6,Kerap,Tidak pernah,5
+Lelaki,71,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Merokok,Tidak,1000,Tidak,Tidak,Tidak,23.52,1,14,6,Kerap,Kerap,5
+Lelaki,72,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,1190,Tidak,Tidak,Tidak,23.77,2,14,6,Kerap,Kerap,6
+Lelaki,79,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,1800,Tidak,Tidak,Tidak,23.02,2,12,6,Kerap,Kerap,6
+Perempuan,87,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,600,Tidak,Tidak,Tidak,26.83,1,14,6,Kadang-kadang,Tidak pernah,4.5
+Perempuan,77,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,3000,Ya,Tidak,Tidak,23.21,2,14,6,Kadang-kadang,Tidak pernah,4.5
+Perempuan,74,MCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,150,Ya,Tidak,Tidak,20.34,1,14,6,Kerap,Tidak pernah,5
+Perempuan,87,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,200,Tidak,Tidak,Tidak,23.52,3,8,6,Kadang-kadang,Tidak pernah,8
+Lelaki,84,NoMCI,Balu/Duda,10,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,4500,Tidak,Tidak,Tidak,17.42,0,14,6,Kerap,Kerap,5
+Perempuan,73,NoMCI,Berkahwin,5,Sekolah Rendah,Tidak merokok,Tidak,350,Tidak,Tidak,Tidak,30.65,3,14,6,Kerap,Kerap,4.5
+Perempuan,81,NoMCI,Balu/Duda,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1200,Tidak,Tidak,Tidak,33.21,6,10,6,Kerap,Tidak pernah,6
+Perempuan,83,MCI,Balu/Duda,1,Sekolah Rendah,Tidak merokok,Ya,700,Ya,Tidak,Tidak,26.27,2,10,6,Kadang-kadang,Kerap,7
+Lelaki,75,NoMCI,Berkahwin,5,Sekolah Rendah,Merokok,Tidak,800,Tidak,Tidak,Tidak,28.23,0,14,6,Kerap,Tidak pernah,6
+Perempuan,80,NoMCI,Balu/Duda,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1500,Tidak,Tidak,Tidak,28.29,5,14,6,Kerap,Kerap,8
+Perempuan,79,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,300,Tidak,Tidak,Tidak,24.14,3,11,6,Kerap,Tidak pernah,9
+Lelaki,79,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Merokok,Tidak,540,Ya,Tidak,Ya,30.83,2,14,6,Kadang-kadang,Kerap,7
+Lelaki,78,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,200,Tidak,Tidak,Ya,28.2,0,13,6,Kerap,Tidak pernah,8
+Perempuan,73,MCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,600,Tidak,Tidak,Tidak,23.41,2,13,6,Kerap,Tidak pernah,7
+Perempuan,76,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,600,Tidak,Tidak,Tidak,20.93,2,9,6,Kerap,Tidak pernah,8.5
+Perempuan,72,NoMCI,Berkahwin,3,Sekolah Rendah,Tidak merokok,Tidak,1200,Tidak,Tidak,Tidak,25.8,0,14,6,Kerap,Tidak pernah,6.5
+Lelaki,75,NoMCI,Berkahwin,1,Sekolah Rendah,Tidak merokok,Tidak,1000,Ya,Ya,Tidak,23.5,3,13,6,Kerap,Kerap,5
+Lelaki,86,NoMCI,Berkahwin,0,Tidak Bersekolah,Merokok,Tidak,320,Ya,Ya,Tidak,21.55,5,11,6,Kerap,Kerap,5
+Perempuan,75,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,200,Tidak,Ya,Tidak,22.47,2,8,6,Kerap,Tidak pernah,8
+Perempuan,75,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,300,Tidak,Ya,Tidak,24.67,4,12,6,Kerap,Tidak pernah,5.5
+Lelaki,89,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,6600,Tidak,Tidak,Tidak,29.22,2,13,6,Kerap,Kerap,7
+Lelaki,78,MCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,1000,Tidak,Tidak,Tidak,22.19,1,14,6,Kerap,Tidak pernah,5
+Perempuan,72,NoMCI,Berkahwin,5,Sekolah Rendah,Tidak merokok,Tidak,500,Ya,Tidak,Tidak,21.57,1,12,6,Kerap,Kerap,7
+Lelaki,86,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,1830,Ya,Tidak,Tidak,29.75,1,14,6,Kerap,Kerap,6
+Perempuan,72,NoMCI,Berkahwin,4,Sekolah Rendah,Tidak merokok,Tidak,400,Ya,Ya,Ya,26.15,8,14,6,Kerap,Tidak pernah,6
+Lelaki,81,NoMCI,Berkahwin,2,Sekolah Rendah,Tidak merokok,Tidak,1700,Ya,Ya,Tidak,24.99,4,14,6,Kerap,Tidak pernah,6
+Lelaki,75,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,100,Tidak,Tidak,Tidak,28.71,2,9,6,Kadang-kadang,Tidak pernah,7.5
+Lelaki,83,NoMCI,Balu/Duda,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,500,Tidak,Tidak,Tidak,23.56,2,13,6,Kerap,Kerap,6.5
+Perempuan,74,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,100,Tidak,Tidak,Tidak,31.08,3,13,6,Kadang-kadang,Tidak pernah,4
+Perempuan,77,MCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1100,Tidak,Ya,Tidak,21.96,3,8,6,Kerap,Kerap,5.5
+Lelaki,87,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,200,Ya,Ya,Ya,20.12,3,12,6,Kerap,Tidak pernah,6.5
+Lelaki,82,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,300,Tidak,Tidak,Tidak,24.38,1,13,6,Kerap,Tidak pernah,5
+Perempuan,80,NoMCI,Balu/Duda,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,450,Ya,Ya,Ya,21.18,4,10,6,Kerap,Tidak pernah,9.5
+Perempuan,75,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,700,Tidak,Tidak,Tidak,31.25,2,14,6,Kerap,Tidak pernah,7.5
+Lelaki,76,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Merokok,Tidak,2000,Tidak,Tidak,Tidak,23.58,3,13,6,Kerap,Tidak pernah,4
+Perempuan,72,MCI,Berkahwin,15,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Ya,1150,Tidak,Tidak,Tidak,28.01,3,14,6,Kerap,Kerap,4
+Perempuan,82,NoMCI,Balu/Duda,11,Tidak Bersekolah,Tidak merokok,Tidak,100,Ya,Tidak,Tidak,26.51,2,14,6,Kadang-kadang,Tidak pernah,4
+Lelaki,81,NoMCI,Berkahwin,7,Sekolah Menengah/PMR/SPM,Merokok,Tidak,1300,Tidak,Tidak,Tidak,24.67,5,14,6,Kerap,Kadang-kadang,7.5
+Perempuan,89,NoMCI,Balu/Duda,6,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,2800,Ya,Ya,Tidak,22.57,2,14,6,Kerap,Tidak pernah,7.5
+Perempuan,72,NoMCI,Berkahwin,2,Sekolah Rendah,Tidak merokok,Tidak,900,Ya,Ya,Tidak,34.01,2,14,6,Kerap,Tidak pernah,3
+Lelaki,75,NoMCI,Berkahwin,6,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1000,Ya,Ya,Ya,26.15,0,11,6,Kerap,Kadang-kadang,10
+Perempuan,74,NoMCI,Balu/Duda,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1300,Tidak,Tidak,Tidak,28.1,10,10,6,Kerap,Kadang-kadang,5
+Perempuan,74,MCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,1700,Tidak,Tidak,Tidak,32.89,2,12,6,Kadang-kadang,Tidak pernah,2.5
+Lelaki,84,MCI,Berkahwin,6,Sekolah Rendah,Bekas perokok,Tidak,1100,Ya,Tidak,Ya,26.53,0,14,6,Kadang-kadang,Tidak pernah,4
+Perempuan,76,MCI,Berkahwin,2,Sekolah Rendah,Tidak merokok,Tidak,350,Ya,Tidak,Tidak,22.25,2,14,6,Kadang-kadang,Kadang-kadang,4
+Perempuan,81,MCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,3200,Tidak,Tidak,Tidak,24.55,1,13,6,Kadang-kadang,Kadang-kadang,5
+Perempuan,79,MCI,Balu/Duda,3,Sekolah Rendah,Tidak merokok,Tidak,1500,Tidak,Ya,Tidak,19.39,6,14,6,Kadang-kadang,Kerap,4
+Perempuan,82,MCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,1000,Ya,Tidak,Tidak,26.98,3,14,6,Tidak pernah,Kerap,4.5
+Perempuan,87,MCI,Bercerai/Berpisah,0,Tidak Bersekolah,Tidak merokok,Ya,300,Tidak,Tidak,Tidak,23.97,5,12,6,Tidak pernah,Tidak pernah,4.5
+Lelaki,92,MCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,2500,Tidak,Tidak,Tidak,27.10,6,14,6,Tidak pernah,Kerap,2.5
+Perempuan,81,MCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,500,Ya,Tidak,Tidak,21.79,5,14,6,Tidak pernah,Kerap,4.5
+Lelaki,72,MCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,500,Ya,Tidak,Ya,25.66,1,14,6,Tidak pernah,Kerap,4
+Lelaki,74,MCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,600,Tidak,Tidak,Tidak,22.41,2,14,6,Kadang-kadang,Kerap,4
+Perempuan,87,MCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,1500,Ya,Ya,Ya,24.92,4,14,6,Tidak pernah,Kerap,6.5
+Lelaki,76,MCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,500,Tidak,Tidak,Tidak,21.75,1,14,6,Tidak pernah,Kerap,2.5
+Perempuan,73,MCI,Balu/Duda,1,Sekolah Rendah,Tidak merokok,Tidak,1300,Tidak,Tidak,Tidak,25.73,3,14,6,Kerap,Kerap,4
+Perempuan,80,MCI,Balu/Duda,5,Sekolah Rendah,Tidak merokok,Tidak,1200,Tidak,Tidak,Tidak,24.69,2,14,6,Kadang-kadang,Tidak pernah,4
+Perempuan,74,MCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,1500,Tidak,Tidak,Tidak,29.68,0,14,6,Kadang-kadang,Tidak pernah,5.5
+Perempuan,76,MCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,200,Tidak,Tidak,Tidak,27.89,1,13,6,Kadang-kadang,Kadang-kadang,3.5
+Perempuan,74,MCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1000,Tidak,Ya,Tidak,25.05,1,14,6,Kerap,Tidak pernah,6
+Perempuan,79,MCI,Balu/Duda,5,Sekolah Rendah,Tidak merokok,Tidak,1000,Ya,Tidak,Tidak,24.08,2,11,6,Tidak pernah,Tidak pernah,6
+Lelaki,83,MCI,Balu/Duda,5,Sekolah Rendah,Bekas perokok,Tidak,1000,Ya,Tidak,Ya,28.14,1,13,6,Kadang-kadang,Kerap,3.5
+Lelaki,82,MCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,500,Tidak,Tidak,Tidak,22.21,2,13,6,Kadang-kadang,Kerap,4
+Perempuan,74,MCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,100,Ya,Tidak,Tidak,20.86,3,14,6,Tidak pernah,Kerap,4
+Lelaki,76,MCI,Berkahwin,8,Sekolah Rendah,Tidak merokok,Ya,1200,Tidak,Tidak,Tidak,24.52,0,13,6,Tidak pernah,Tidak pernah,4
+Perempuan,84,MCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,100,Tidak,Tidak,Tidak,22.82,3,13,6,Tidak pernah,Tidak pernah,3
+Perempuan,83,MCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,600,Ya,Tidak,Tidak,25.90,0,14,6,Tidak pernah,Tidak pernah,3.5
+Lelaki,88,MCI,Berkahwin,10,Sekolah Menengah/PMR/SPM,Bekas perokok,Tidak,1000,Tidak,Tidak,Tidak,22.46,5,14,6,Tidak pernah,Kerap,4
+Lelaki,79,MCI,Berkahwin,5,Sekolah Rendah,Merokok,Ya,500,Tidak,Ya,Tidak,20.44,5,12,6,Tidak pernah,Kerap,3.5
+Lelaki,77,MCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,300,Ya,Ya,Ya,23.25,2,14,6,Kadang-kadang,Kerap,5
+Perempuan,88,MCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,400,Ya,Tidak,Tidak,21.27,1,11,6,Tidak pernah,Kerap,5
+Lelaki,84,MCI,Berkahwin,5,Sekolah Rendah,Tidak merokok,Ya,1000,Tidak,Ya,Ya,21.08,1,14,6,Tidak pernah,Kerap,4.5
+Perempuan,77,MCI,Berkahwin,5,Sekolah Rendah,Tidak merokok,Tidak,300,Ya,Tidak,Tidak,27.55,3,14,6,Tidak pernah,Kerap,6.5
+Perempuan,78,MCI,Berkahwin,3,Sekolah Rendah,Tidak merokok,Tidak,200,Ya,Ya,Tidak,26.73,2,14,6,Tidak pernah,Tidak pernah,2
+Lelaki,90,MCI,Berkahwin,1,Sekolah Rendah,Tidak merokok,Tidak,50000,Ya,Tidak,Tidak,28.85,2,11,6,Tidak pernah,Kerap,5
+Perempuan,82,MCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,2000,Ya,Tidak,Tidak,25.75,1,14,6,Kadang-kadang,Kerap,4
+Lelaki,73,MCI,Berkahwin,10,Sekolah Menengah/PMR/SPM,Bekas perokok,Tidak,1900,Tidak,Ya,Tidak,18.98,2,13,6,Kadang-kadang,Tidak pernah,4
+Lelaki,81,MCI,Berkahwin,6,Sekolah Rendah,Bekas perokok,Tidak,1500,Ya,Ya,Tidak,25.20,1,14,6,Tidak pernah,Kerap,3.5
+Perempuan,74,MCI,Berkahwin,3,Sekolah Rendah,Bekas perokok,Tidak,500,Ya,Ya,Tidak,26.13,3,12,6,Tidak pernah,Kadang-kadang,4
+Lelaki,94,MCI,Berkahwin,3,Sekolah Rendah,Tidak merokok,Tidak,200,Ya,Tidak,Tidak,21.15,8,12,6,Tidak pernah,Tidak pernah,4
+Perempuan,73,MCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,300,Ya,Ya,Tidak,26.30,4,14,6,Tidak pernah,Kadang-kadang,3
+Perempuan,81,MCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,300,Ya,Ya,Ya,24.50,2,11,6,Tidak pernah,Tidak pernah,5.5
+Perempuan,83,MCI,Berkahwin,4,Sekolah Rendah,Tidak merokok,Tidak,1000,Ya,Ya,Tidak,28.97,3,14,6,Tidak pernah,Tidak pernah,4
+Perempuan,75,MCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,200,Tidak,Tidak,Tidak,27.43,2,14,6,Tidak pernah,Kadang-kadang,4
+Perempuan,82,MCI,Balu/Duda,2,Sekolah Rendah,Tidak merokok,Tidak,1350,Ya,Tidak,Ya,22.98,3,13,6,Kadang-kadang,Tidak pernah,1.5
+Perempuan,80,MCI,Balu/Duda,5,Sekolah Rendah,Tidak merokok,Tidak,200,Tidak,Tidak,Ya,18.01,3,12,6,Tidak pernah,Kerap,2.5
+Lelaki,83,MCI,Bujang,4,Sekolah Rendah,Merokok,Tidak,1350,Tidak,Tidak,Tidak,25.16,3,13,6,Kadang-kadang,Kadang-kadang,4
+Lelaki,87,MCI,Berkahwin,6,Sekolah Rendah,Bekas perokok,Tidak,300,Ya,Tidak,Tidak,23.23,4,10,6,Kadang-kadang,Kerap,4
+Lelaki,86,MCI,Berkahwin,3,Sekolah Rendah,Tidak merokok,Tidak,250,Tidak,Tidak,Tidak,22.10,1,11,6,Kadang-kadang,Tidak pernah,4
+Lelaki,76,MCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,600,Tidak,Tidak,Tidak,21.50,1,14,6,Kadang-kadang,Kerap,5
+Lelaki,75,MCI,Berkahwin,0,Tidak Bersekolah,Merokok,Tidak,600,Tidak,Tidak,Ya,21.66,5,14,6,Kadang-kadang,Kerap,5
+Lelaki,73,MCI,Berkahwin,4,Sekolah Rendah,Merokok,Tidak,2100,Ya,Ya,Tidak,28.30,3,14,6,Kadang-kadang,Kerap,4
+Lelaki,82,MCI,Berkahwin,0,Tidak Bersekolah,Merokok,Tidak,650,Tidak,Tidak,Tidak,23.98,3,13,6,Kadang-kadang,Kerap,2.5
+Lelaki,76,MCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,450,Ya,Tidak,Tidak,25.33,3,14,6,Kadang-kadang,Kerap,4
+Perempuan,85,MCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,250,Tidak,Tidak,Tidak,18.38,1,13,6,Tidak pernah,Tidak pernah,3.5
+Lelaki,73,MCI,Berkahwin,6,Sekolah Rendah,Bekas perokok,Tidak,300,Tidak,Tidak,Tidak,17.10,0,12,6,Kadang-kadang,Tidak pernah,3
+Lelaki,87,MCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,400,Tidak,Tidak,Tidak,21.31,3,12,6,Tidak pernah,Tidak pernah,3.5
+Lelaki,74,MCI,Berkahwin,0,Tidak Bersekolah,Merokok,Tidak,700,Tidak,Tidak,Tidak,21.29,3,13,6,Kadang-kadang,Kerap,4
+Lelaki,83,MCI,Bujang,5,Sekolah Rendah,Bekas perokok,Tidak,300,Ya,Ya,Ya,26.32,3,13,6,Kadang-kadang,Tidak pernah,4
+Lelaki,83,MCI,Berkahwin,0,Tidak Bersekolah,Merokok,Tidak,400,Tidak,Tidak,Tidak,22.42,1,13,6,Kadang-kadang,Tidak pernah,3.5
+Perempuan,75,MCI,Balu/Duda,0,Tidak Bersekolah,Merokok,Tidak,300,Tidak,Tidak,Tidak,19.22,4,13,6,Kadang-kadang,Kerap,4
+Lelaki,74,MCI,Berkahwin,6,Sekolah Rendah,Bekas perokok,Tidak,600,Tidak,Ya,Ya,25.83,0,14,6,Kadang-kadang,Tidak pernah,4
+Perempuan,72,MCI,Balu/Duda,3,Sekolah Rendah,Tidak merokok,Tidak,200,Ya,Tidak,Ya,27.68,1,14,6,Tidak pernah,Tidak pernah,4
+Perempuan,85,MCI,Balu/Duda,4,Sekolah Rendah,Tidak merokok,Tidak,400,Ya,Tidak,Ya,26.74,2,10,6,Tidak pernah,Tidak pernah,3.5
+Lelaki,77,MCI,Berkahwin,3,Sekolah Rendah,Merokok,Tidak,700,Tidak,Tidak,Tidak,24.95,1,11,6,Tidak pernah,Tidak pernah,0.5
+Perempuan,75,MCI,Berkahwin,2,Sekolah Rendah,Tidak merokok,Tidak,500,Tidak,Tidak,Tidak,25.80,3,14,6,Tidak pernah,Tidak pernah,3
+Perempuan,76,MCI,Balu/Duda,2,Sekolah Rendah,Tidak merokok,Tidak,300,Tidak,Tidak,Tidak,21.17,3,14,6,Kadang-kadang,Tidak pernah,4.5
+Lelaki,83,MCI,Berkahwin,4,Sekolah Rendah,Tidak merokok,Tidak,400,Ya,Tidak,Tidak,17.26,3,12,6,Tidak pernah,Tidak pernah,3
+Lelaki,87,MCI,Bercerai/Berpisah,0,Tidak Bersekolah,Merokok,Tidak,350,Tidak,Tidak,Tidak,22.20,3,13,6,Tidak pernah,Tidak pernah,1.5
+Lelaki,76,MCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,600,Tidak,Tidak,Tidak,25.68,2,14,6,Kadang-kadang,Tidak pernah,5
+Perempuan,74,MCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,300,Ya,Ya,Ya,23.51,3,12,6,Tidak pernah,Tidak pernah,4.5
+Lelaki,83,MCI,Berkahwin,0,Tidak Bersekolah,Merokok,Tidak,400,Tidak,Tidak,Tidak,27.49,8,11,6,Tidak pernah,Tidak pernah,4.5
+Lelaki,79,MCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,1000,Tidak,Ya,Tidak,15.36,2,14,6,Tidak pernah,Tidak pernah,3.5
+Lelaki,77,MCI,Berkahwin,0,Tidak Bersekolah,Bekas perokok,Tidak,300,Tidak,Tidak,Tidak,25.29,2,13,6,Kadang-kadang,Tidak pernah,2.5
+Perempuan,78,MCI,Balu/Duda,2,Sekolah Rendah,Tidak merokok,Tidak,500,Ya,Tidak,Tidak,24.29,2,11,6,Tidak pernah,Kerap,5
+Lelaki,85,MCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,300,Ya,Tidak,Tidak,29.47,2,14,6,Kadang-kadang,Tidak pernah,5
+Lelaki,74,MCI,Bujang,3,Sekolah Rendah,Merokok,Tidak,300,Tidak,Tidak,Ya,21.50,1,13,6,Kadang-kadang,Tidak pernah,3.5
+Perempuan,80,MCI,Balu/Duda,5,Sekolah Rendah,Tidak merokok,Tidak,300,Tidak,Tidak,Tidak,26.66,2,11,6,Tidak pernah,Tidak pernah,4
+Lelaki,78,MCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,900,Ya,Tidak,Tidak,26.64,2,12,6,Kadang-kadang,Tidak pernah,3.5
+Perempuan,78,MCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,500,Ya,Ya,Tidak,21.87,2,11,6,Kadang-kadang,Tidak pernah,4
+Lelaki,78,MCI,Berkahwin,2,Sekolah Rendah,Merokok,Tidak,350,Tidak,Tidak,Ya,18.02,2,9,6,Tidak pernah,Tidak pernah,3
+Lelaki,73,MCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,2200,Tidak,Tidak,Ya,28.73,1,13,6,Tidak pernah,Tidak pernah,4
+Lelaki,74,MCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,300,Tidak,Tidak,Tidak,25.22,1,13,6,Kadang-kadang,Tidak pernah,5
+Perempuan,76,MCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1800,Ya,Ya,Tidak,26.20,2,12,6,Tidak pernah,Kerap,4.5
+Lelaki,84,MCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,500,Ya,Ya,Tidak,23.18,2,14,6,Tidak pernah,Tidak pernah,3.5
+Perempuan,74,MCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,9000,Tidak,Tidak,Tidak,35.76,4,13,6,Tidak pernah,Tidak pernah,2
+Perempuan,79,MCI,Balu/Duda,5,Sekolah Rendah,Tidak merokok,Tidak,3300,Ya,Ya,Ya,19.65,0,14,6,Tidak pernah,Tidak pernah,6
+Perempuan,84,MCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,100,Tidak,Tidak,Tidak,20.08,2,12,6,Tidak pernah,Tidak pernah,3
+Lelaki,83,MCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Ya,300,Tidak,Tidak,Tidak,24.21,8,12,6,Tidak pernah,Tidak pernah,4
+Perempuan,85,MCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,200,Ya,Ya,Tidak,19.33,2,13,6,Tidak pernah,Kerap,4
+Lelaki,81,MCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,1500,Tidak,Tidak,Ya,23.05,1,14,6,Kadang-kadang,Kerap,4
+Perempuan,85,MCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,1350,Tidak,Tidak,Tidak,20.27,7,6,6,Tidak pernah,Tidak pernah,4
+Perempuan,82,MCI,Berkahwin,1,Sekolah Rendah,Tidak merokok,Tidak,100,Tidak,Tidak,Tidak,28.79,3,13,6,Tidak pernah,Tidak pernah,5
+Perempuan,80,MCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,1350,Tidak,Tidak,Tidak,21.91,0,14,6,Tidak pernah,Kerap,2.5
+Lelaki,83,MCI,Berkahwin,6,Sekolah Rendah,Merokok,Ya,2500,Ya,Ya,Ya,25.96,3,14,6,Tidak pernah,Kerap,2.5
+Perempuan,74,MCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,300,Ya,Ya,Ya,23.07,0,14,6,Tidak pernah,Tidak pernah,2
+Perempuan,85,MCI,Bujang,2,Sekolah Rendah,Tidak merokok,Tidak,2000,Ya,Ya,Ya,24.45,5,13,6,Tidak pernah,Kerap,4.5
+Perempuan,83,MCI,Balu/Duda,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1000,Tidak,Tidak,Tidak,21.78,11,14,6,Tidak pernah,Tidak pernah,4
+Perempuan,89,MCI,Balu/Duda,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,600,Tidak,Tidak,Tidak,34.10,1,13,6,Tidak pernah,Kerap,4
+Perempuan,81,MCI,Balu/Duda,3,Sekolah Rendah,Tidak merokok,Tidak,1000,Ya,Ya,Ya,28.87,4,13,6,Tidak pernah,Tidak pernah,4.5
+Lelaki,88,MCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1000,Ya,Ya,Tidak,26.16,5,12,6,Kadang-kadang,Kerap,3.5
+Perempuan,78,MCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,500,Ya,Ya,Ya,26.02,1,13,6,Tidak pernah,Kerap,4
+Perempuan,84,MCI,Berkahwin,2,Sekolah Rendah,Tidak merokok,Tidak,650,Tidak,Tidak,Tidak,24.79,1,14,6,Kadang-kadang,Kerap,4
+Perempuan,76,MCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,5500,Ya,Ya,Tidak,25.62,1,14,6,Tidak pernah,Kerap,4
+Perempuan,82,MCI,Balu/Duda,3,Sekolah Rendah,Tidak merokok,Tidak,973,Ya,Ya,Ya,28.55,4,14,6,Tidak pernah,Kerap,2.5
+Perempuan,81,MCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,2000,Ya,Tidak,Ya,34.90,2,13,6,Tidak pernah,Kerap,4
+Perempuan,84,MCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,1000,Ya,Ya,Tidak,25.90,4,7,6,Tidak pernah,Kerap,4
+Perempuan,71,MCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,6000,Tidak,Tidak,Tidak,27.27,3,13,6,Kadang-kadang,Kerap,4.5
+Perempuan,72,MCI,Bercerai/Berpisah,0,Tidak Bersekolah,Bekas perokok,Tidak,3000,Tidak,Tidak,Tidak,26.43,3,13,6,Kadang-kadang,Kerap,5
+Lelaki,73,MCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,2000,Ya,Ya,Ya,23.96,0,14,6,Kerap,Kerap,5
+Lelaki,76,MCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,900,Tidak,Tidak,Tidak,19.06,3,13,6,Tidak pernah,Tidak pernah,5.5
+Perempuan,82,NoMCI,Balu/Duda,4,Sekolah Rendah,Tidak merokok,Tidak,1000,Tidak,Tidak,Tidak,16.06,0,7,6,Kadang-kadang,Kerap,4.5
+Perempuan,76,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,1000,Ya,Tidak,Tidak,23.65,3,14,6,Kadang-kadang,Tidak pernah,9.5
+Perempuan,77,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,3000,Tidak,Tidak,Tidak,25.00,1,13,6,Kerap,Tidak pernah,6.5
+Perempuan,81,NoMCI,Berkahwin,4,Sekolah Rendah,Tidak merokok,Tidak,2000,Tidak,Tidak,Tidak,23.87,2,12,6,Kerap,Tidak pernah,4
+Perempuan,77,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,1500,Ya,Tidak,Tidak,25.60,1,13,6,Kadang-kadang,Tidak pernah,8.5
+Perempuan,82,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,700,Ya,Tidak,Tidak,28.43,7,4,6,Kadang-kadang,Kerap,6.5
+Perempuan,83,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,1900,Ya,Tidak,Tidak,23.67,3,12,6,Tidak pernah,Tidak pernah,6.5
+Lelaki,76,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,3000,Ya,Ya,Tidak,32.36,0,14,6,Kadang-kadang,Kerap,6.5
+Perempuan,80,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,2000,Ya,Ya,Ya,31.79,1,12,6,Kerap,Tidak pernah,6.5
+Lelaki,87,NoMCI,Berkahwin,6,Sekolah Rendah,Bekas perokok,Tidak,1200,Ya,Tidak,Tidak,29.62,1,13,6,Kadang-kadang,Tidak pernah,6.5
+Perempuan,84,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,1200,Ya,Tidak,Tidak,26.53,3,12,6,Tidak pernah,Kerap,6.5
+Perempuan,72,NoMCI,Berkahwin,3,Sekolah Rendah,Tidak merokok,Tidak,3000,Ya,Tidak,Tidak,16.19,2,14,6,Kadang-kadang,Tidak pernah,6
+Perempuan,74,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1785,Ya,Ya,Ya,29.19,2,14,6,Kadang-kadang,Tidak pernah,8.5
+Perempuan,74,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,1300,Ya,Tidak,Tidak,28.67,1,13,6,Kadang-kadang,Tidak pernah,7
+Lelaki,82,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,1300,Ya,Tidak,Tidak,24.64,2,14,6,Kadang-kadang,Kerap,6.5
+Perempuan,76,NoMCI,Berkahwin,1,Sekolah Rendah,Tidak merokok,Tidak,1000,Ya,Ya,Tidak,24.37,1,12,6,Kerap,Tidak pernah,5.5
+Perempuan,91,NoMCI,Balu/Duda,2,Sekolah Rendah,Tidak merokok,Tidak,1100,Ya,Tidak,Ya,21.88,2,13,6,Kadang-kadang,Kerap,5.5
+Perempuan,86,NoMCI,Balu/Duda,3,Sekolah Rendah,Tidak merokok,Tidak,1650,Ya,Tidak,Tidak,30.68,1,14,6,Kadang-kadang,Tidak pernah,6
+Perempuan,78,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,1350,Ya,Tidak,Tidak,22.20,1,14,6,Kadang-kadang,Tidak pernah,5
+Perempuan,76,NoMCI,Berkahwin,4,Sekolah Rendah,Tidak merokok,Tidak,1200,Ya,Tidak,Tidak,25.12,1,14,6,Kadang-kadang,Tidak pernah,8
+Perempuan,79,NoMCI,Bercerai/Berpisah,3,Sekolah Rendah,Tidak merokok,Tidak,1480,Tidak,Tidak,Tidak,19.50,2,14,6,Kadang-kadang,Tidak pernah,6.5
+Perempuan,76,NoMCI,Balu/Duda,3,Sekolah Rendah,Tidak merokok,Tidak,2000,Ya,Tidak,Ya,23.46,5,9,6,Tidak pernah,Tidak pernah,7
+Perempuan,82,NoMCI,Balu/Duda,3,Sekolah Rendah,Tidak merokok,Tidak,1350,Ya,Ya,Tidak,38.16,0,10,6,Tidak pernah,Kerap,8.5
+Lelaki,87,NoMCI,Berkahwin,5,Sekolah Rendah,Tidak merokok,Tidak,3000,Ya,Tidak,Ya,27.76,1,12,6,Kadang-kadang,Kerap,5
+Perempuan,79,NoMCI,Berkahwin,3,Sekolah Rendah,Tidak merokok,Tidak,2700,Ya,Tidak,Tidak,35.27,3,11,6,Kadang-kadang,Tidak pernah,6.5
+Perempuan,71,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,1900,Ya,Tidak,Tidak,29.59,1,14,6,Kerap,Tidak pernah,6
+Perempuan,72,NoMCI,Berkahwin,3,Sekolah Rendah,Tidak merokok,Tidak,1800,Tidak,Tidak,Tidak,23.52,0,14,6,Kadang-kadang,Tidak pernah,6.5
+Perempuan,75,NoMCI,Berkahwin,5,Sekolah Rendah,Tidak merokok,Tidak,2000,Tidak,Ya,Tidak,23.70,0,14,6,Kerap,Tidak pernah,8
+Perempuan,81,NoMCI,Balu/Duda,3,Sekolah Rendah,Tidak merokok,Tidak,800,Ya,Tidak,Ya,25.08,1,8,6,Tidak pernah,Tidak pernah,5.5
+Perempuan,76,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1200,Ya,Tidak,Ya,39.20,3,14,6,Kadang-kadang,Tidak pernah,6
+Perempuan,77,NoMCI,Berkahwin,4,Sekolah Rendah,Tidak merokok,Tidak,1200,Tidak,Tidak,Tidak,20.21,1,13,6,Kadang-kadang,Tidak pernah,6.5
+Lelaki,81,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,2000,Ya,Tidak,Tidak,25.26,3,14,6,Kadang-kadang,Tidak pernah,5.5
+Perempuan,89,NoMCI,Balu/Duda,5,Sekolah Rendah,Tidak merokok,Tidak,1100,Tidak,Tidak,Tidak,18.70,2,12,6,Kadang-kadang,Tidak pernah,6.5
+Perempuan,79,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,300,Ya,Tidak,Tidak,27.17,0,13,6,Kadang-kadang,Tidak pernah,4
+Lelaki,84,NoMCI,Berkahwin,4,Sekolah Rendah,Merokok,Tidak,1600,Ya,Tidak,Tidak,23.03,0,14,6,Kadang-kadang,Kerap,4
+Perempuan,73,NoMCI,Berkahwin,3,Sekolah Rendah,Tidak merokok,Tidak,1000,Tidak,Tidak,Tidak,21.52,3,14,6,Kadang-kadang,Kerap,5.5
+Perempuan,75,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,1650,Ya,Tidak,Tidak,29.48,0,13,6,Kadang-kadang,Kerap,8.5
+Perempuan,81,NoMCI,Berkahwin,5,Sekolah Rendah,Tidak merokok,Tidak,1700,Ya,Tidak,Ya,20.67,0,14,6,Tidak pernah,Tidak pernah,6.5
+Perempuan,76,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,2800,Ya,Tidak,Ya,27.17,0,13,6,Kadang-kadang,Tidak pernah,6.5
+Perempuan,77,NoMCI,Balu/Duda,3,Sekolah Rendah,Tidak merokok,Tidak,900,Tidak,Tidak,Tidak,22.09,3,9,6,Kadang-kadang,Tidak pernah,5
+Lelaki,76,NoMCI,Berkahwin,2,Sekolah Rendah,Bekas perokok,Tidak,1200,Tidak,Tidak,Tidak,19.56,3,13,6,Tidak pernah,Kerap,4.5
+Perempuan,87,NoMCI,Berkahwin,3,Sekolah Rendah,Tidak merokok,Tidak,200,Tidak,Tidak,Tidak,21.33,2,9,6,Tidak pernah,Kerap,8
+Lelaki,80,NoMCI,Bujang,3,Sekolah Rendah,Tidak merokok,Tidak,300,Ya,Ya,Tidak,30.01,2,13,6,Tidak pernah,Kerap,7.5
+Lelaki,87,NoMCI,Berkahwin,5,Sekolah Rendah,Tidak merokok,Tidak,100,Ya,Tidak,Ya,25.02,5,5,6,Tidak pernah,Kerap,6.5
+Perempuan,74,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,100,Tidak,Tidak,Tidak,21.71,1,14,6,Tidak pernah,Tidak pernah,10
+Lelaki,80,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,200,Ya,Tidak,Tidak,21.52,0,14,6,Tidak pernah,Kerap,9.5
+Perempuan,79,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,700,Tidak,Tidak,Tidak,30.57,5,13,6,Tidak pernah,Tidak pernah,6.5
+Perempuan,84,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,200,Tidak,Ya,Ya,25.43,6,13,6,Kadang-kadang,Tidak pernah,6.5
+Perempuan,86,NoMCI,Bercerai/Berpisah,5,Sekolah Rendah,Tidak merokok,Tidak,170,Ya,Ya,Ya,31.00,4,13,6,Kadang-kadang,Kerap,6.5
+Lelaki,85,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,150,Ya,Ya,Ya,24.81,11,14,6,Tidak pernah,Tidak pernah,9.5
+Perempuan,89,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,100,Tidak,Tidak,Tidak,22.35,3,12,6,Tidak pernah,Kerap,6.5
+Perempuan,78,NoMCI,Berkahwin,2,Sekolah Rendah,Tidak merokok,Tidak,500,Tidak,Tidak,Tidak,27.48,2,13,6,Tidak pernah,Kerap,6.5
+Perempuan,83,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,250,Tidak,Tidak,Tidak,24.13,6,14,6,Tidak pernah,Kerap,5
+Perempuan,88,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,1000,Ya,Tidak,Ya,28.36,2,12,6,Tidak pernah,Kerap,6.5
+Lelaki,84,NoMCI,Berkahwin,12,Sekolah Menengah/PMR/SPM,Bekas perokok,Tidak,1200,Ya,Ya,Tidak,27.46,2,12,6,Kerap,Kerap,6.5
+Perempuan,88,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,200,Ya,Tidak,Ya,30.33,3,4,6,Tidak pernah,Tidak pernah,4
+Perempuan,94,NoMCI,Berkahwin,0,Tidak Bersekolah,Bekas perokok,Tidak,300,Tidak,Tidak,Tidak,20.04,11,4,6,Tidak pernah,Tidak pernah,7
+Perempuan,79,NoMCI,Bercerai/Berpisah,0,Tidak Bersekolah,Tidak merokok,Tidak,300,Ya,Tidak,Tidak,29.98,7,11,6,Tidak pernah,Tidak pernah,7
+Perempuan,94,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,300,Tidak,Tidak,Tidak,20.59,1,13,6,Tidak pernah,Tidak pernah,8
+Lelaki,81,NoMCI,Berkahwin,4,Sekolah Rendah,Tidak merokok,Tidak,500,Ya,Tidak,Ya,25.39,0,13,6,Tidak pernah,Tidak pernah,6.5
+Lelaki,79,NoMCI,Berkahwin,0,Tidak Bersekolah,Merokok,Ya,500,Tidak,Tidak,Tidak,20.67,0,12,6,Kadang-kadang,Tidak pernah,8
+Perempuan,74,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Ya,3000,Tidak,Tidak,Tidak,25.80,3,13,6,Kadang-kadang,Kadang-kadang,6.5
+Lelaki,93,NoMCI,Berkahwin,5,Sekolah Rendah,Tidak merokok,Tidak,500,Ya,Tidak,Tidak,21.89,2,10,6,Tidak pernah,Kerap,7.5
+Lelaki,77,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,5000,Ya,Tidak,Tidak,23.53,1,14,6,Tidak pernah,Kerap,7
+Lelaki,86,NoMCI,Berkahwin,2,Sekolah Rendah,Tidak merokok,Tidak,500,Ya,Tidak,Tidak,25.71,0,14,6,Kadang-kadang,Kerap,7
+Perempuan,87,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,300,Tidak,Tidak,Tidak,33.59,3,12,6,Tidak pernah,Tidak pernah,7
+Lelaki,86,NoMCI,Berkahwin,4,Sekolah Rendah,Tidak merokok,Tidak,1000,Tidak,Tidak,Tidak,22.47,2,14,6,Kadang-kadang,Kadang-kadang,7
+Perempuan,73,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,2100,Tidak,Tidak,Tidak,25.27,0,13,6,Tidak pernah,Kerap,6.5
+Perempuan,78,NoMCI,Berkahwin,5,Sekolah Rendah,Tidak merokok,Tidak,300,Ya,Tidak,Ya,24.55,2,14,6,Tidak pernah,Kerap,5.5
+Perempuan,91,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,300,Ya,Tidak,Tidak,21.60,2,13,6,Tidak pernah,Tidak pernah,8.5
+Lelaki,76,NoMCI,Berkahwin,6,Sekolah Rendah,Bekas perokok,Ya,1000,Ya,Tidak,Tidak,24.57,0,14,6,Kadang-kadang,Kerap,9
+Lelaki,80,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Ya,300,Tidak,Ya,Tidak,33.20,3,14,6,Tidak pernah,Kerap,6.5
+Lelaki,76,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,4400,Tidak,Tidak,Ya,25.70,4,14,6,Kadang-kadang,Tidak pernah,6
+Perempuan,86,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,1500,Ya,Ya,Tidak,21.77,0,14,6,Kadang-kadang,Kerap,6.5
+Perempuan,74,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,400,Tidak,Tidak,Ya,26.17,3,14,6,Tidak pernah,Kerap,6.5
+Perempuan,73,NoMCI,Berkahwin,15,Diploma,Tidak merokok,Tidak,2110,Tidak,Tidak,Tidak,23.71,0,14,6,Kadang-kadang,Kerap,8
+Perempuan,77,NoMCI,Bercerai/Berpisah,6,Sekolah Rendah,Tidak merokok,Tidak,700,Ya,Ya,Tidak,24.47,9,14,6,Kadang-kadang,Kerap,6.5
+Lelaki,91,NoMCI,Berkahwin,4,Sekolah Rendah,Bekas perokok,Tidak,400,Ya,Tidak,Ya,26.67,1,14,6,Kadang-kadang,Tidak pernah,6.5
+Perempuan,87,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,300,Tidak,Tidak,Tidak,25.52,1,10,6,Kadang-kadang,Kadang-kadang,6.5
+Lelaki,90,NoMCI,Berkahwin,5,Sekolah Rendah,Bekas perokok,Ya,300,Ya,Tidak,Tidak,19.43,1,12,6,Tidak pernah,Kerap,7.5
+Lelaki,71,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Bekas perokok,Tidak,400,Ya,Ya,Ya,36.39,3,14,6,Kadang-kadang,Tidak pernah,6
+Perempuan,75,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Merokok,Tidak,350,Ya,Ya,Tidak,31.08,10,14,6,Kerap,Kadang-kadang,6.5
+Perempuan,79,NoMCI,Balu/Duda,12,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,5400,Ya,Ya,Tidak,22.49,1,14,6,Kadang-kadang,Kerap,9.5
+Perempuan,80,NoMCI,Berkahwin,4,Sekolah Rendah,Tidak merokok,Tidak,1500,Tidak,Tidak,Tidak,21.14,2,11,6,Tidak pernah,Kerap,10
+Lelaki,76,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Merokok,Tidak,1500,Tidak,Tidak,Tidak,28.23,3,11,6,Kadang-kadang,Tidak pernah,6.5
+Perempuan,87,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1700,Tidak,Tidak,Tidak,21.97,0,14,6,Kerap,Kerap,6.5
+Lelaki,73,NoMCI,Bujang,9,Sekolah Menengah/PMR/SPM,Bekas perokok,Tidak,400,Tidak,Tidak,Tidak,23.45,4,14,6,Kadang-kadang,Tidak pernah,5.5
+Lelaki,93,NoMCI,Berkahwin,16,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Tidak,3800,Ya,Ya,Tidak,18.49,2,14,6,Tidak pernah,Kerap,9
+Lelaki,85,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Bekas perokok,Ya,400,Tidak,Tidak,Ya,19.76,2,14,6,Tidak pernah,Kerap,6.5
+Perempuan,78,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,1300,Tidak,Ya,Tidak,23.66,1,12,6,Tidak pernah,Tidak pernah,9
+Perempuan,79,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,3000,Ya,Tidak,Tidak,19.92,3,13,6,Tidak pernah,Kerap,8.5
+Perempuan,74,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,300,Ya,Tidak,Ya,34.85,10,14,6,Tidak pernah,Kerap,6.5
+Perempuan,83,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,200,Ya,Ya,Tidak,21.46,4,14,6,Tidak pernah,Kerap,6.5
+Lelaki,81,NoMCI,Berkahwin,14,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Tidak,2500,Tidak,Ya,Ya,27.43,2,14,6,Kadang-kadang,Kerap,6
+Lelaki,77,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Merokok,Tidak,1700,Tidak,Tidak,Tidak,25.59,4,14,6,Kerap,Tidak pernah,4.5
+Lelaki,71,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,770,Tidak,Tidak,Tidak,23.91,3,13,6,Tidak pernah,Kadang-kadang,5
+Perempuan,80,NoMCI,Bercerai/Berpisah,0,Tidak Bersekolah,Tidak merokok,Tidak,500,Tidak,Tidak,Ya,25.49,5,8,6,Tidak pernah,Tidak pernah,6.5
+Lelaki,75,NoMCI,Berkahwin,10,Sekolah Menengah/PMR/SPM,Bekas perokok,Tidak,1100,Ya,Tidak,Ya,27.05,5,10,6,Tidak pernah,Tidak pernah,5
+Lelaki,82,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,900,Tidak,Tidak,Ya,26.94,2,13,6,Tidak pernah,Tidak pernah,6.5
+Perempuan,84,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,50,Ya,Ya,Tidak,22.50,1,13,6,Tidak pernah,Kadang-kadang,6.5
+Lelaki,73,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,1000,Ya,Ya,Ya,28.61,1,13,6,Kadang-kadang,Kerap,6.5
+Perempuan,72,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1150,Ya,Ya,Tidak,36.19,2,14,6,Kadang-kadang,Kerap,5.5
+Perempuan,72,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,100,Tidak,Tidak,Tidak,23.54,3,9,6,Kadang-kadang,Kerap,7.5
+Lelaki,77,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,750,Ya,Tidak,Ya,30.23,3,13,6,Tidak pernah,Tidak pernah,5.5
+Perempuan,84,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,200,Tidak,Tidak,Tidak,29.58,2,14,6,Tidak pernah,Kerap,3
+Lelaki,84,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,300,Tidak,Tidak,Tidak,20.59,0,13,6,Tidak pernah,Kerap,6.5
+Perempuan,84,NoMCI,Berkahwin,3,Sekolah Rendah,Tidak merokok,Tidak,200,Tidak,Tidak,Tidak,29.04,4,12,6,Kadang-kadang,Tidak pernah,7.5
+Perempuan,85,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,100,Tidak,Ya,Tidak,25.45,1,6,6,Tidak pernah,Tidak pernah,7.5
+Perempuan,83,NoMCI,Berkahwin,2,Sekolah Rendah,Tidak merokok,Tidak,1200,Tidak,Ya,Tidak,22.11,2,14,6,Tidak pernah,Tidak pernah,6.5
+Perempuan,75,NoMCI,Berkahwin,2,Sekolah Rendah,Tidak merokok,Tidak,500,Ya,Tidak,Tidak,31.73,5,13,6,Tidak pernah,Tidak pernah,8
+Lelaki,75,NoMCI,Berkahwin,8,Sekolah Rendah,Merokok,Tidak,800,Tidak,Tidak,Tidak,22.34,2,13,6,Tidak pernah,Kerap,6
+Perempuan,87,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,1000,Ya,Ya,Tidak,27.80,2,13,6,Tidak pernah,Kadang-kadang,7
+Lelaki,79,NoMCI,Berkahwin,7,Sekolah Rendah,Tidak merokok,Tidak,5000,Ya,Ya,Tidak,28.14,1,14,6,Tidak pernah,Tidak pernah,6.5
+Lelaki,73,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1100,Ya,Ya,Tidak,30.67,1,14,6,Tidak pernah,Kerap,8.5
+Lelaki,79,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,600,Ya,Ya,Tidak,23.58,1,12,6,Kadang-kadang,Kerap,8
+Lelaki,78,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,800,Tidak,Ya,Tidak,26.35,2,12,6,Tidak pernah,Kerap,6.5
+Perempuan,78,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,500,Tidak,Tidak,Tidak,30.88,0,14,6,Kadang-kadang,Tidak pernah,5
+Lelaki,81,NoMCI,Berkahwin,6,Sekolah Rendah,Bekas perokok,Ya,300,Ya,Tidak,Ya,22.06,1,14,6,Kadang-kadang,Kerap,7
+Perempuan,80,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1000,Ya,Ya,Ya,26.11,2,14,6,Tidak pernah,Tidak pernah,7.5
+Perempuan,79,NoMCI,Berkahwin,3,Sekolah Rendah,Tidak merokok,Tidak,100,Ya,Ya,Ya,28.05,1,14,6,Tidak pernah,Kerap,8
+Perempuan,82,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,400,Tidak,Ya,Tidak,23.91,8,7,6,Tidak pernah,Kerap,8
+Perempuan,78,NoMCI,Balu/Duda,5,Sekolah Rendah,Tidak merokok,Tidak,150,Ya,Tidak,Ya,30.12,1,14,6,Tidak pernah,Tidak pernah,7.5
+Perempuan,101,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,50,Ya,Ya,Tidak,18.79,4,7,6,Tidak pernah,Tidak pernah,7.5
+Perempuan,95,NoMCI,Balu/Duda,3,Sekolah Rendah,Tidak merokok,Tidak,900,Ya,Tidak,Ya,22.23,6,3,6,Tidak pernah,Tidak pernah,5.5
+Perempuan,79,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,1000,Ya,Ya,Tidak,27.21,1,13,6,Kerap,Kerap,7.5
+Perempuan,86,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,100,Tidak,Tidak,Tidak,34.42,2,9,6,Tidak pernah,Tidak pernah,6
+Perempuan,76,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,1000,Ya,Ya,Tidak,23.49,3,11,6,Kadang-kadang,Kerap,8.5
+Perempuan,75,NoMCI,Balu/Duda,5,Sekolah Rendah,Tidak merokok,Tidak,1000,Tidak,Tidak,Tidak,30.16,2,13,6,Tidak pernah,Tidak pernah,5.5
+Perempuan,90,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,200,Ya,Tidak,Tidak,19.10,1,11,6,Tidak pernah,Tidak pernah,6.5
+Perempuan,79,NoMCI,Balu/Duda,5,Sekolah Rendah,Tidak merokok,Tidak,300,Ya,Tidak,Tidak,22.78,1,13,6,Tidak pernah,Kerap,6
+Perempuan,81,NoMCI,Berkahwin,5,Sekolah Rendah,Tidak merokok,Tidak,1250,Ya,Ya,Tidak,28.14,0,13,6,Tidak pernah,Kerap,6.5
+Lelaki,78,NoMCI,Balu/Duda,0,Tidak Bersekolah,Merokok,Tidak,2000,Tidak,Tidak,Tidak,24.40,3,13,5,Kadang-kadang,Kerap,6
+Perempuan,74,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,1350,Ya,Ya,Tidak,20.72,3,13,6,Kadang-kadang,Kadang-kadang,6.5
+Lelaki,72,NoMCI,Berkahwin,5,Sekolah Rendah,Merokok,Tidak,300,Tidak,Tidak,Tidak,16.27,2,8,6,Tidak pernah,Tidak pernah,7
+Lelaki,73,NoMCI,Berkahwin,17,Sijil/Diploma/Ijazah/Sarjana/PhD,Bekas perokok,Tidak,1600,Ya,Ya,Tidak,27.62,3,13,6,Tidak pernah,Tidak pernah,6.5
+Lelaki,75,NoMCI,Balu/Duda,11,Sekolah Menengah/PMR/SPM,Bekas perokok,Tidak,2000,Tidak,Tidak,Ya,31.72,1,14,6,Kerap,Tidak pernah,6.5
+Perempuan,80,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,7250,Ya,Ya,Tidak,28.93,4,14,6,Tidak pernah,Kadang-kadang,6.5
+Lelaki,90,NoMCI,Berkahwin,6,Sekolah Rendah,Bekas perokok,Tidak,2600,Tidak,Ya,Tidak,29.26,5,14,6,Kadang-kadang,Tidak pernah,4
+Perempuan,75,NoMCI,Berkahwin,13,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Tidak,4000,Tidak,Tidak,Tidak,34.41,1,14,6,Tidak pernah,Tidak pernah,6.5
+Perempuan,79,NoMCI,Balu/Duda,13,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Tidak,6200,Ya,Ya,Tidak,34.22,0,12,6,Tidak pernah,Tidak pernah,6.5
+Perempuan,78,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1300,Ya,Ya,Tidak,27.38,4,14,6,Kadang-kadang,Kerap,6.5
+Lelaki,76,NoMCI,Berkahwin,13,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Tidak,3100,Tidak,Tidak,Tidak,21.99,0,13,6,Kerap,Tidak pernah,6.5
+Lelaki,86,NoMCI,Berkahwin,6,Sekolah Rendah,Bekas perokok,Tidak,12200,Ya,Ya,Tidak,20.30,4,13,6,Kerap,Tidak pernah,7.5
+Lelaki,81,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,4350,Ya,Ya,Ya,23.51,0,13,6,Kerap,Kerap,6.5
+Lelaki,72,NoMCI,Berkahwin,10,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1500,Ya,Tidak,Ya,31.76,6,13,6,Kadang-kadang,Tidak pernah,5
+Perempuan,78,NoMCI,Balu/Duda,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Ya,7000,Ya,Ya,Tidak,34.40,2,14,6,Tidak pernah,Kadang-kadang,7
+Perempuan,77,NoMCI,Berkahwin,12,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,3650,Ya,Tidak,Tidak,27.12,6,14,6,Tidak pernah,Tidak pernah,5.5
+Perempuan,78,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,3573,Ya,Ya,Tidak,28.31,2,14,6,Kadang-kadang,Tidak pernah,6.5
+Lelaki,81,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,3573,Ya,Tidak,Ya,26.92,1,14,6,Kadang-kadang,Kerap,7
+Lelaki,73,NoMCI,Berkahwin,13,Sijil/Diploma/Ijazah/Sarjana/PhD,Merokok,Tidak,3000,Tidak,Ya,Tidak,27.96,6,14,6,Kerap,Tidak pernah,6.5
+Perempuan,83,NoMCI,Balu/Duda,10,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,7200,Ya,Tidak,Tidak,27.67,2,13,6,Kadang-kadang,Tidak pernah,6
+Lelaki,92,NoMCI,Berkahwin,10,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1300,Ya,Ya,Tidak,27.63,5,11,6,Kadang-kadang,Tidak pernah,8
+Perempuan,77,NoMCI,Berkahwin,10,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1200,Ya,Tidak,Tidak,23.14,2,14,6,Kadang-kadang,Tidak pernah,6
+Perempuan,74,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,600,Tidak,Tidak,Tidak,22.61,1,13,6,Kerap,Tidak pernah,5.5
+Perempuan,75,NoMCI,Berkahwin,13,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Tidak,3300,Tidak,Tidak,Tidak,24.85,2,14,6,Kadang-kadang,Kerap,6.5
+Perempuan,75,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,2000,Tidak,Tidak,Tidak,35.69,4,14,6,Tidak pernah,Kerap,7
+Perempuan,75,NoMCI,Berkahwin,13,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Tidak,2000,Tidak,Tidak,Tidak,30.12,2,14,6,Tidak pernah,Tidak pernah,7.5
+Lelaki,73,NoMCI,Berkahwin,13,Sijil/Diploma/Ijazah/Sarjana/PhD,Bekas perokok,Tidak,3000,Ya,Tidak,Tidak,33.34,1,14,6,Kadang-kadang,Kerap,6.5
+Perempuan,72,NoMCI,Balu/Duda,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,300,Tidak,Ya,Ya,27.84,8,13,6,Tidak pernah,Kerap,6.5
+Perempuan,83,NoMCI,Berkahwin,3,Sekolah Rendah,Tidak merokok,Tidak,200,Ya,Tidak,Tidak,25.37,6,13,6,Tidak pernah,Kerap,5.5
+Perempuan,96,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,700,Tidak,Tidak,Ya,29.00,9,12,6,Tidak pernah,Kerap,8
+Perempuan,72,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1000,Tidak,Tidak,Tidak,21.74,5,14,6,Kerap,Kadang-kadang,6.5
+Lelaki,80,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,1350,Ya,Ya,Tidak,28.23,7,13,6,Kadang-kadang,Kadang-kadang,6.5
+Lelaki,78,NoMCI,Berkahwin,13,Sijil/Diploma/Ijazah/Sarjana/PhD,Bekas perokok,Tidak,2500,Ya,Ya,Ya,20.35,8,14,6,Tidak pernah,Kerap,6.5
+Perempuan,78,NoMCI,Balu/Duda,3,Sekolah Rendah,Tidak merokok,Tidak,1350,Tidak,Tidak,Tidak,21.35,3,14,6,Tidak pernah,Kerap,6.5
+Perempuan,78,NoMCI,Berkahwin,16,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Tidak,1000,Ya,Ya,Tidak,24.84,4,14,6,Kerap,Tidak pernah,6
+Perempuan,74,NoMCI,Berkahwin,14,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Tidak,3700,Tidak,Tidak,Tidak,24.73,3,14,6,Tidak pernah,Kadang-kadang,6.5
+Lelaki,78,NoMCI,Berkahwin,17,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Tidak,12000,Ya,Tidak,Tidak,26.61,3,12,6,Kadang-kadang,Kerap,4
+Perempuan,75,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,4800,Tidak,Tidak,Tidak,17.17,1,14,6,Kadang-kadang,Kerap,6.5
+Lelaki,77,NoMCI,Berkahwin,18,Sarjana,Tidak merokok,Tidak,1350,Tidak,Ya,Tidak,27.93,1,14,6,Tidak pernah,Kerap,6.5
+Lelaki,76,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,6300,Ya,Ya,Tidak,22.97,2,14,6,Tidak pernah,Kerap,5
+Perempuan,80,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,1000,Ya,Ya,Ya,28.13,0,14,6,Kadang-kadang,Kerap,6.5
+Perempuan,73,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,2010,Ya,Ya,Tidak,26.01,0,14,6,Kerap,Kerap,6.5
+Lelaki,82,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Ya,3500,Tidak,Tidak,Ya,22.24,1,14,6,Tidak pernah,Kerap,6.5
+Perempuan,81,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1000,Ya,Ya,Tidak,23.51,0,14,6,Tidak pernah,Kadang-kadang,5.5
+Lelaki,74,NoMCI,Berkahwin,13,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Ya,5000,Tidak,Tidak,Tidak,25.32,2,14,6,Tidak pernah,Kerap,5.5
+Lelaki,76,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,5300,Ya,Ya,Tidak,22.33,4,14,6,Tidak pernah,Tidak pernah,7
+Perempuan,76,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,300,Tidak,Ya,Tidak,27.16,5,14,6,Tidak pernah,Kadang-kadang,6.5
+Perempuan,79,NoMCI,Berkahwin,7,Sekolah Rendah,Tidak merokok,Tidak,100,Tidak,Tidak,Tidak,23.74,9,14,6,Tidak pernah,Kerap,6.5
+Perempuan,91,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,1500,Ya,Ya,Ya,27.03,1,14,6,Tidak pernah,Kerap,6.5
+Lelaki,86,NoMCI,Berkahwin,3,Sekolah Rendah,Tidak merokok,Tidak,800,Tidak,Tidak,Ya,22.17,1,12,6,Tidak pernah,Kerap,6.5
+Perempuan,78,NoMCI,Berkahwin,3,Sekolah Rendah,Tidak merokok,Tidak,500,Tidak,Ya,Tidak,15.33,5,12,6,Tidak pernah,Tidak pernah,6.5
+Lelaki,72,NoMCI,Berkahwin,5,Sekolah Rendah,Tidak merokok,Tidak,1000,Ya,Tidak,Tidak,32.90,1,14,6,Kadang-kadang,Kerap,6.5
+Lelaki,90,NoMCI,Berkahwin,1,Sekolah Rendah,Bekas perokok,Tidak,150,Ya,Ya,Tidak,28.86,1,14,6,Tidak pernah,Kerap,8.5
+Lelaki,75,NoMCI,Berkahwin,6,Sekolah Rendah,Bekas perokok,Ya,2000,Ya,Tidak,Tidak,23.62,5,14,6,Tidak pernah,Kerap,7.5
+Perempuan,85,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,200,Ya,Ya,Tidak,33.11,4,14,6,Tidak pernah,Tidak pernah,6.5
+Perempuan,72,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,4000,Tidak,Ya,Ya,20.07,2,14,6,Kadang-kadang,Kerap,6.5
+Perempuan,86,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,300,Ya,Ya,Tidak,28.92,4,12,6,Tidak pernah,Tidak pernah,6.5
+Perempuan,76,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,200,Ya,Tidak,Tidak,20.79,7,13,6,Tidak pernah,Tidak pernah,7.5
+Lelaki,80,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,1000,Ya,Ya,Ya,21.58,3,14,6,Tidak pernah,Kerap,6.5
+Perempuan,77,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,500,Ya,Tidak,Tidak,23.89,3,14,6,Tidak pernah,Kerap,7.5
+Lelaki,77,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,1000,Ya,Tidak,Tidak,27.86,2,14,6,Tidak pernah,Tidak pernah,6.5
+Perempuan,80,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,0,Ya,Tidak,Ya,31.73,3,13,6,Tidak pernah,Kerap,7
+Perempuan,76,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,500,Ya,Ya,Tidak,27.16,0,12,6,Tidak pernah,Kadang-kadang,6.5
+Perempuan,81,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,0,Ya,Tidak,Tidak,25.25,5,10,6,Tidak pernah,Tidak pernah,7
+Perempuan,82,NoMCI,Balu/Duda,3,Sekolah Rendah,Tidak merokok,Tidak,300,Ya,Tidak,Tidak,23.34,0,14,6,Tidak pernah,Kerap,7
+Lelaki,82,NoMCI,Berkahwin,6,Sekolah Rendah,Bekas perokok,Tidak,2500,Tidak,Tidak,Tidak,23.53,4,13,6,Kerap,Tidak pernah,7
+Perempuan,73,NoMCI,Berkahwin,13,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Tidak,2100,Ya,Tidak,Ya,30.24,0,14,6,Tidak pernah,Tidak pernah,6.5
+Perempuan,75,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,600,Ya,Tidak,Tidak,28.51,4,12,6,Tidak pernah,Kerap,6.5
+Perempuan,74,NoMCI,Balu/Duda,12,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,900,Ya,Tidak,Ya,21.33,1,13,6,Kadang-kadang,Tidak pernah,6.5
+Perempuan,75,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,1500,Ya,Tidak,Tidak,25.13,0,13,6,Kerap,Kadang-kadang,6.5
+Perempuan,83,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,2000,Ya,Tidak,Tidak,28.19,5,5,6,Tidak pernah,Tidak pernah,7
+Lelaki,87,NoMCI,Berkahwin,4,Sekolah Rendah,Tidak merokok,Tidak,2000,Ya,Tidak,Ya,24.05,4,8,6,Tidak pernah,Kadang-kadang,6.5
+Lelaki,80,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,1350,Tidak,Tidak,Tidak,22.66,6,14,6,Tidak pernah,Kerap,6.5
+Perempuan,78,NoMCI,Balu/Duda,16,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Tidak,4200,Ya,Ya,Ya,24.09,1,14,6,Tidak pernah,Kerap,6.5
+Perempuan,85,NoMCI,Bujang,6,Sekolah Rendah,Tidak merokok,Tidak,3500,Ya,Ya,Ya,22.55,3,14,6,Tidak pernah,Kerap,6.5
+Perempuan,72,NoMCI,Berkahwin,13,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Ya,300,Ya,Ya,Tidak,21.36,0,14,6,Tidak pernah,Kerap,8.5
+Perempuan,84,NoMCI,Berkahwin,1,Sekolah Rendah,Tidak merokok,Tidak,1400,Ya,Tidak,Ya,22.84,8,14,6,Tidak pernah,Kerap,6.5
+Lelaki,72,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,2800,Tidak,Ya,Ya,25.67,2,14,6,Kadang-kadang,Kerap,7.5
+Perempuan,76,NoMCI,Berkahwin,12,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,200,Ya,Ya,Ya,29.17,0,14,6,Kadang-kadang,Kerap,9
+Lelaki,89,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,200,Ya,Ya,Ya,26.77,2,14,6,Tidak pernah,Tidak pernah,9.5
+Lelaki,74,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,500,Tidak,Ya,Tidak,29.58,5,13,6,Tidak pernah,Tidak pernah,6
+Perempuan,73,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,600,Tidak,Tidak,Tidak,34.12,3,14,6,Kerap,Tidak pernah,7.5
+Lelaki,79,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Bekas perokok,Tidak,1565,Ya,Ya,Ya,27.69,1,14,6,Tidak pernah,Kerap,6.5
+Perempuan,73,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1200,Tidak,Tidak,Tidak,22.96,1,14,6,Kadang-kadang,Tidak pernah,6.5
+Perempuan,78,NoMCI,Balu/Duda,10,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,500,Tidak,Ya,Tidak,17.93,1,14,6,Tidak pernah,Kerap,6.5
+Perempuan,77,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,2000,Tidak,Ya,Tidak,27.96,0,14,6,Kadang-kadang,Kerap,5
+Lelaki,80,NoMCI,Berkahwin,13,Sijil/Diploma/Ijazah/Sarjana/PhD,Bekas perokok,Ya,1800,Ya,Tidak,Ya,25.11,2,14,6,Tidak pernah,Kerap,9.5
+Perempuan,73,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,5000,Tidak,Ya,Tidak,32.92,2,13,6,Tidak pernah,Kadang-kadang,6.5
+Lelaki,79,NoMCI,Berkahwin,4,Sekolah Rendah,Tidak merokok,Tidak,4500,Tidak,Tidak,Tidak,25.02,2,14,6,Tidak pernah,Kerap,6.5
+Perempuan,83,NoMCI,Balu/Duda,2,Sekolah Rendah,Bekas perokok,Tidak,700,Tidak,Tidak,Tidak,19.70,7,14,6,Tidak pernah,Kerap,7
+Lelaki,80,NoMCI,Berkahwin,15,Diploma,Tidak merokok,Tidak,4000,Ya,Tidak,Ya,22.99,1,14,6,Tidak pernah,Tidak pernah,6.5
+Perempuan,88,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,100,Tidak,Tidak,Tidak,29.09,5,14,6,Tidak pernah,Tidak pernah,8
+Lelaki,84,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Ya,1200,Ya,Tidak,Tidak,23.25,2,14,6,Tidak pernah,Tidak pernah,6
+Lelaki,77,NoMCI,Berkahwin,3,Sekolah Rendah,Tidak merokok,Tidak,600,Tidak,Tidak,Tidak,25.92,0,13,6,Tidak pernah,Kadang-kadang,6.5
+Perempuan,80,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,100,Ya,Tidak,Ya,21.79,7,14,6,Tidak pernah,Kerap,3
+Lelaki,74,NoMCI,Berkahwin,16,Sijil/Diploma/Ijazah/Sarjana/PhD,Merokok,Tidak,1500,Ya,Ya,Ya,23.64,3,14,6,Kadang-kadang,Kerap,6.5
+Perempuan,72,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,800,Ya,Ya,Tidak,29.77,1,14,6,Kadang-kadang,Tidak pernah,7
+Lelaki,82,NoMCI,Berkahwin,20,PhD,Bekas perokok,Tidak,3800,Tidak,Ya,Tidak,24.65,2,14,6,Tidak pernah,Kerap,7
+Perempuan,73,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Ya,300,Ya,Tidak,Ya,30.60,5,9,6,Tidak pernah,Kerap,8.5
+Lelaki,80,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Ya,1600,Ya,Ya,Ya,30.38,2,14,6,Kerap,Kadang-kadang,4.5
+Perempuan,73,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,12000,Ya,Ya,Ya,28.81,4,14,6,Kerap,Kadang-kadang,7
+Perempuan,78,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,900,Ya,Ya,Ya,28.87,5,13,6,Kadang-kadang,Kerap,7.5
+Perempuan,74,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,500,Ya,Ya,Tidak,31.29,2,14,6,Kadang-kadang,Tidak pernah,7
+Perempuan,80,NoMCI,Balu/Duda,13,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Tidak,1000,Tidak,Tidak,Tidak,26.42,2,13,6,Kadang-kadang,Kerap,11
+Perempuan,79,NoMCI,Berkahwin,12,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,4290,Tidak,Tidak,Tidak,36.96,0,14,6,Kadang-kadang,Kerap,7
+Perempuan,73,NoMCI,Balu/Duda,8,Sekolah Rendah,Tidak merokok,Tidak,2300,Ya,Tidak,Tidak,28.93,3,14,6,Kadang-kadang,Kerap,8
+Perempuan,86,NoMCI,Balu/Duda,4,Sekolah Rendah,Tidak merokok,Tidak,1000,Tidak,Ya,Tidak,26.00,2,14,6,Kadang-kadang,Kerap,8
+Perempuan,84,NoMCI,Balu/Duda,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1050,Ya,Ya,Tidak,24.96,1,7,6,Tidak pernah,Tidak pernah,9.5
+Perempuan,74,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Ya,500,Tidak,Ya,Tidak,22.55,4,14,6,Tidak pernah,Kerap,6.5
+Perempuan,74,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,1350,Tidak,Tidak,Tidak,31.51,2,14,6,Tidak pernah,Kerap,7.5
+Lelaki,80,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,750,Tidak,Tidak,Tidak,25.01,3,13,6,Kadang-kadang,Kadang-kadang,6.5
+Lelaki,95,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,1700,Ya,Ya,Tidak,23.99,0,12,6,Kadang-kadang,Kerap,8
+Perempuan,74,NoMCI,Balu/Duda,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,0,Ya,Tidak,Tidak,28.49,0,12,6,Tidak pernah,Tidak pernah,10
+Lelaki,74,NoMCI,Berkahwin,16,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Tidak,9000,Ya,Tidak,Tidak,27.34,2,14,6,Kadang-kadang,Kerap,5.5
+Lelaki,83,NoMCI,Berkahwin,7,Sekolah Rendah,Tidak merokok,Tidak,30000,Ya,Ya,Tidak,30.26,0,13,6,Kadang-kadang,Tidak pernah,7.5
+Perempuan,74,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,2000,Tidak,Tidak,Tidak,17.75,1,13,6,Tidak pernah,Tidak pernah,6.5
+Lelaki,75,NoMCI,Berkahwin,13,Sijil/Diploma/Ijazah/Sarjana/PhD,Merokok,Tidak,6500,Ya,Ya,Tidak,40.70,1,13,6,Kadang-kadang,Kerap,6.5
+Lelaki,75,NoMCI,Berkahwin,18,Sarjana,Tidak merokok,Tidak,6000,Ya,Ya,Tidak,24.39,0,13,6,Kadang-kadang,Kerap,9.5
+Lelaki,77,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,7000,Ya,Ya,Tidak,25.87,1,14,6,Kadang-kadang,Kerap,8
+Lelaki,81,NoMCI,Berkahwin,13,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Tidak,3500,Tidak,Ya,Tidak,22.30,5,14,6,Kadang-kadang,Kadang-kadang,8
+Perempuan,74,NoMCI,Berkahwin,16,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Tidak,3500,Tidak,Ya,Tidak,28.26,3,12,6,Kerap,Tidak pernah,8
+Lelaki,78,NoMCI,Berkahwin,16,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Tidak,5000,Ya,Ya,Tidak,26.36,3,14,6,Kadang-kadang,Tidak pernah,8.5
+Lelaki,79,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,7000,Ya,Tidak,Tidak,30.03,1,14,6,Kadang-kadang,Kadang-kadang,6.5
+Perempuan,77,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,3000,Ya,Ya,Ya,26.36,2,14,6,Kadang-kadang,Kerap,6.5
+Lelaki,78,NoMCI,Balu/Duda,16,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Tidak,6000,Tidak,Tidak,Tidak,30.75,0,13,6,Tidak pernah,Kerap,4.5
+Lelaki,84,NoMCI,Berkahwin,7,Sekolah Rendah,Tidak merokok,Tidak,100,Ya,Ya,Ya,31.60,1,14,6,Tidak pernah,Kerap,9
+Perempuan,75,NoMCI,Berkahwin,4,Sekolah Rendah,Tidak merokok,Tidak,5000,Ya,Tidak,Ya,35.11,2,14,6,Tidak pernah,Kerap,7
+Perempuan,84,NoMCI,Balu/Duda,4,Sekolah Rendah,Tidak merokok,Tidak,800,Ya,Ya,Tidak,25.14,0,14,6,Kadang-kadang,Tidak pernah,6
+Lelaki,87,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,1270,Ya,Tidak,Tidak,20.66,0,14,6,Kadang-kadang,Tidak pernah,5
+Lelaki,79,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,2000,Ya,Tidak,Tidak,24.56,2,14,6,Kadang-kadang,Kerap,6
+Perempuan,73,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Ya,300,Ya,Tidak,Tidak,26.91,10,12,6,Tidak pernah,Tidak pernah,6.5
+Perempuan,74,NoMCI,Berkahwin,4,Sekolah Rendah,Tidak merokok,Tidak,700,Ya,Tidak,Ya,31.98,0,12,6,Tidak pernah,Tidak pernah,6.5
+Perempuan,80,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,900,Ya,Ya,Ya,33.58,0,14,6,Kadang-kadang,Kerap,6.5
+Lelaki,90,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,2500,Tidak,Tidak,Tidak,20.70,3,14,6,Tidak pernah,Tidak pernah,6.5
+Lelaki,78,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,1600,Ya,Tidak,Tidak,25.63,4,8,6,Tidak pernah,Kerap,6.5
+Perempuan,75,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,200,Ya,Ya,Tidak,32.83,2,13,6,Tidak pernah,Kerap,9.5
+Lelaki,83,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,900,Tidak,Tidak,Ya,26.96,0,14,6,Kadang-kadang,Kerap,6.5
+Lelaki,76,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,300,Ya,Ya,Tidak,27.91,2,14,6,Kadang-kadang,Kerap,6.5
+Perempuan,77,NoMCI,Berkahwin,0,Tidak Bersekolah,Bekas perokok,Tidak,300,Ya,Tidak,Ya,30.77,1,14,6,Tidak pernah,Tidak pernah,6.5
+Lelaki,72,NoMCI,Berkahwin,3,Sekolah Rendah,Merokok,Tidak,0,Ya,Ya,Ya,32.07,5,12,6,Tidak pernah,Kerap,8
+Lelaki,86,NoMCI,Berkahwin,6,Sekolah Rendah,Bekas perokok,Ya,1350,Ya,Ya,Ya,34.43,3,13,6,Kadang-kadang,Kadang-kadang,6.5
+Lelaki,73,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1350,Ya,Ya,Ya,29.13,3,13,6,Kerap,Kerap,7
+Lelaki,75,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,1500,Ya,Tidak,Tidak,29.68,2,14,6,Kerap,Kadang-kadang,7
+Lelaki,75,NoMCI,Berkahwin,6,Sekolah Rendah,Bekas perokok,Tidak,800,Ya,Ya,Ya,25.93,2,13,6,Kadang-kadang,Tidak pernah,7
+Lelaki,83,NoMCI,Berkahwin,5,Sekolah Rendah,Merokok,Tidak,7000,Tidak,Ya,Tidak,27.64,0,12,6,Kadang-kadang,Kadang-kadang,4
+Perempuan,72,NoMCI,Berkahwin,1,Sekolah Rendah,Tidak merokok,Tidak,1000,Ya,Ya,Ya,26.80,3,14,6,Tidak pernah,Tidak pernah,4
+Perempuan,80,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,400,Ya,Ya,Tidak,20.81,0,8,6,Kadang-kadang,Tidak pernah,5.5
+Perempuan,75,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,700,Tidak,Tidak,Ya,19.38,3,13,6,Kadang-kadang,Kadang-kadang,5.5
+Lelaki,77,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Bekas perokok,Tidak,800,Ya,Ya,Tidak,35.55,4,14,6,Kerap,Tidak pernah,5.5
+Perempuan,78,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,2050,Ya,Tidak,Ya,26.43,2,14,6,Tidak pernah,Kadang-kadang,6.5
+Perempuan,93,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,1400,Ya,Tidak,Tidak,27.67,1,13,6,Tidak pernah,Tidak pernah,5.5
+Lelaki,89,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,500,Ya,Tidak,Ya,29.53,2,10,6,Kadang-kadang,Tidak pernah,6.5
+Perempuan,75,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,1550,Ya,Ya,Tidak,32.13,0,14,6,Kerap,Kerap,6
+Perempuan,79,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,1000,Ya,Tidak,Tidak,32.38,2,12,6,Kadang-kadang,Tidak pernah,5.5
+Perempuan,73,NoMCI,Balu/Duda,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1000,Tidak,Tidak,Tidak,29.94,1,14,6,Kadang-kadang,Tidak pernah,5.5
+Lelaki,72,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Merokok,Tidak,600,Ya,Ya,Ya,21.42,4,14,6,Kadang-kadang,Tidak pernah,6
+Lelaki,75,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1500,Ya,Tidak,Tidak,27.42,4,13,6,Kerap,Kerap,4
+Lelaki,87,NoMCI,Balu/Duda,6,Sekolah Rendah,Bekas perokok,Tidak,500,Ya,Ya,Tidak,24.83,1,14,6,Kadang-kadang,Kerap,6
+Perempuan,77,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1870,Ya,Tidak,Tidak,25.07,5,14,6,Kadang-kadang,Tidak pernah,6
+Lelaki,75,NoMCI,Berkahwin,8,Sekolah Rendah,Tidak merokok,Tidak,5020,Ya,Tidak,Ya,23.27,0,14,6,Kadang-kadang,Kerap,5.5
+Perempuan,75,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,700,Ya,Tidak,Ya,19.42,0,14,6,Tidak pernah,Kerap,6.5
+Perempuan,75,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,1000,Ya,Ya,Tidak,22.96,1,10,6,Kadang-kadang,Tidak pernah,5.5
+Perempuan,79,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,1500,Ya,Ya,Ya,26.22,2,13,6,Tidak pernah,Tidak pernah,6
+Perempuan,85,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,9500,Tidak,Tidak,Tidak,26.65,0,14,6,Kadang-kadang,Kerap,7
+Perempuan,77,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,650,Ya,Ya,Ya,29.67,0,12,6,Tidak pernah,Tidak pernah,7.5
+Lelaki,77,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1000,Ya,Ya,Ya,28.17,2,14,6,Kadang-kadang,Kerap,4.5
+Perempuan,82,NoMCI,Balu/Duda,10,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,200,Tidak,Tidak,Tidak,22.62,3,13,6,Tidak pernah,Kerap,7
+Lelaki,82,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,2000,Ya,Ya,Ya,19.18,3,13,6,Kadang-kadang,Kerap,6.5
+Perempuan,78,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,450,Ya,Tidak,Tidak,26.22,7,14,6,Tidak pernah,Tidak pernah,6.5
+Perempuan,74,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,800,Ya,Ya,Ya,27.10,1,14,6,Kadang-kadang,Tidak pernah,4
+Perempuan,76,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,1700,Ya,Ya,Ya,23.31,5,12,6,Tidak pernah,Kerap,4
+Lelaki,79,NoMCI,Berkahwin,12,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,3000,Ya,Tidak,Tidak,29.90,5,12,6,Kadang-kadang,Kerap,6
+Perempuan,76,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,300,Tidak,Tidak,Tidak,33.46,7,14,6,Tidak pernah,Tidak pernah,6.5
+Lelaki,77,NoMCI,Berkahwin,12,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,2500,Ya,Tidak,Ya,36.09,4,13,6,Tidak pernah,Kadang-kadang,5
+Lelaki,86,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,1900,Ya,Ya,Ya,28.86,0,12,6,Kerap,Kadang-kadang,4
+Perempuan,86,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,1400,Ya,Tidak,Tidak,22.06,2,10,6,Kadang-kadang,Kerap,6.5
+Lelaki,78,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Merokok,Tidak,1500,Tidak,Tidak,Tidak,31.03,2,13,6,Kerap,Kerap,6
+Lelaki,78,NoMCI,Berkahwin,6,Sekolah Rendah,Bekas perokok,Tidak,3000,Ya,Ya,Tidak,26.04,2,14,6,Kadang-kadang,Kadang-kadang,4.5
+Perempuan,73,NoMCI,Berkahwin,2,Sekolah Rendah,Tidak merokok,Tidak,2000,Tidak,Tidak,Ya,29.49,1,12,6,Kerap,Tidak pernah,4
+Lelaki,79,NoMCI,Berkahwin,1,Sekolah Rendah,Merokok,Tidak,1800,Ya,Ya,Tidak,28.03,3,14,6,Kerap,Tidak pernah,4
+Perempuan,79,NoMCI,Balu/Duda,5,Sekolah Rendah,Tidak merokok,Tidak,2500,Ya,Tidak,Tidak,21.78,3,14,6,Kerap,Kerap,6
+Perempuan,75,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1000,Ya,Tidak,Ya,32.63,1,14,6,Kadang-kadang,Kerap,4
+Perempuan,74,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,3000,Ya,Ya,Tidak,25.98,2,14,6,Tidak pernah,Kadang-kadang,7
+Perempuan,89,NoMCI,Balu/Duda,4,Sekolah Rendah,Tidak merokok,Tidak,300,Ya,Ya,Tidak,25.89,8,14,6,Tidak pernah,Kerap,5.5
+Lelaki,74,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,700,Tidak,Tidak,Tidak,24.06,0,14,6,Kadang-kadang,Kerap,4
+Perempuan,74,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,200,Ya,Ya,Tidak,23.06,4,14,6,Tidak pernah,Tidak pernah,5.5
+Perempuan,90,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,500,Ya,Tidak,Tidak,23.70,3,13,6,Tidak pernah,Tidak pernah,6
+Perempuan,72,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,350,Tidak,Tidak,Ya,19.14,1,14,6,Kadang-kadang,Tidak pernah,7
+Perempuan,84,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,300,Ya,Tidak,Tidak,29.42,8,14,6,Tidak pernah,Kerap,6
+Perempuan,91,NoMCI,Bercerai/Berpisah,4,Sekolah Rendah,Tidak merokok,Tidak,200,Ya,Tidak,Tidak,27.13,4,8,6,Tidak pernah,Tidak pernah,6.5
+Perempuan,91,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,200,Ya,Ya,Ya,26.44,5,14,6,Tidak pernah,Tidak pernah,6.5
+Perempuan,77,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,1200,Tidak,Ya,Tidak,19.42,5,13,6,Tidak pernah,Kerap,6
+Perempuan,85,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,1000,Ya,Tidak,Tidak,23.33,9,11,6,Kadang-kadang,Kadang-kadang,4
+Lelaki,74,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Bekas perokok,Tidak,1000,Tidak,Tidak,Tidak,18.75,0,14,6,Kerap,Kerap,4
+Perempuan,75,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,500,Ya,Ya,Tidak,26.03,0,14,6,Tidak pernah,Tidak pernah,5
+Perempuan,76,NoMCI,Berkahwin,4,Sekolah Rendah,Tidak merokok,Tidak,500,Ya,Ya,Tidak,35.33,4,10,6,Kadang-kadang,Tidak pernah,4.5
+Perempuan,77,NoMCI,Balu/Duda,4,Sekolah Rendah,Tidak merokok,Tidak,480,Ya,Ya,Ya,38.43,4,12,6,Tidak pernah,Tidak pernah,6.5
+Lelaki,77,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Bekas perokok,Ya,1200,Tidak,Tidak,Tidak,28.07,0,12,6,Kerap,Kerap,4
+Lelaki,73,NoMCI,Berkahwin,10,Sekolah Menengah/PMR/SPM,Bekas perokok,Tidak,2200,Tidak,Ya,Ya,23.16,2,14,6,Kadang-kadang,Kerap,6.5
+Lelaki,82,NoMCI,Berkahwin,4,Sekolah Rendah,Bekas perokok,Tidak,10000,Tidak,Tidak,Tidak,22.04,0,14,6,Tidak pernah,Tidak pernah,4.5
+Perempuan,72,NoMCI,Berkahwin,12,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,600,Tidak,Tidak,Tidak,30.10,1,13,6,Tidak pernah,Tidak pernah,7
+Lelaki,85,NoMCI,Berkahwin,3,Sekolah Rendah,Merokok,Ya,2000,Tidak,Tidak,Tidak,23.44,3,14,6,Tidak pernah,Tidak pernah,6.5
+Lelaki,79,NoMCI,Berkahwin,12,Sekolah Menengah/PMR/SPM,Merokok,Tidak,2000,Tidak,Tidak,Tidak,23.44,0,14,6,Kadang-kadang,Tidak pernah,6
+Lelaki,84,NoMCI,Berkahwin,8,Sekolah Rendah,Merokok,Tidak,1200,Tidak,Tidak,Tidak,21.38,1,13,6,Tidak pernah,Tidak pernah,4
+Perempuan,90,NoMCI,Balu/Duda,0,Tidak Bersekolah,Merokok,Tidak,5000,Tidak,Tidak,Tidak,26.31,3,13,6,Tidak pernah,Tidak pernah,4.5
+Lelaki,81,NoMCI,Balu/Duda,5,Sekolah Rendah,Tidak merokok,Tidak,200,Ya,Ya,Tidak,21.85,5,14,6,Tidak pernah,Tidak pernah,5.5
+Lelaki,73,NoMCI,Berkahwin,8,Sekolah Rendah,Merokok,Ya,300,Ya,Tidak,Tidak,18.76,5,14,6,Tidak pernah,Kerap,4
+Perempuan,80,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,800,Tidak,Tidak,Tidak,23.49,4,13,6,Kerap,Kerap,6
+Perempuan,83,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,400,Ya,Ya,Ya,25.50,4,8,6,Tidak pernah,Kerap,6
+Lelaki,81,NoMCI,Berkahwin,13,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Tidak,1700,Ya,Ya,Tidak,23.83,1,14,6,Kadang-kadang,Kerap,6.5
+Perempuan,81,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,1200,Ya,Ya,Ya,23.46,4,13,6,Tidak pernah,Tidak pernah,4
+Perempuan,84,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,4100,Tidak,Tidak,Tidak,23.88,0,13,6,Kerap,Kerap,6.5
+Perempuan,84,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,1500,Ya,Ya,Tidak,27.15,1,12,6,Kerap,Kerap,6.5
+Perempuan,90,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,2000,Ya,Ya,Ya,24.36,7,12,6,Tidak pernah,Kadang-kadang,4
+Perempuan,74,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,2000,Tidak,Tidak,Tidak,26.28,2,12,6,Kerap,Kerap,4
+Perempuan,73,NoMCI,Balu/Duda,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,800,Tidak,Tidak,Tidak,22.01,7,14,6,Kerap,Tidak pernah,5
+Lelaki,78,NoMCI,Bujang,6,Sekolah Rendah,Tidak merokok,Tidak,1500,Ya,Ya,Tidak,25.56,1,14,6,Kerap,Kerap,5
+Lelaki,78,NoMCI,Berkahwin,12,Sekolah Menengah/PMR/SPM,Bekas perokok,Tidak,2500,Ya,Ya,Ya,26.61,6,14,6,Kerap,Tidak pernah,4.5
+Perempuan,79,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,3000,Ya,Ya,Tidak,26.16,3,13,6,Kadang-kadang,Tidak pernah,4
+Lelaki,85,NoMCI,Berkahwin,5,Sekolah Rendah,Bekas perokok,Tidak,1000,Ya,Ya,Tidak,32.59,3,13,6,Kerap,Tidak pernah,4
+Lelaki,87,NoMCI,Berkahwin,4,Sekolah Rendah,Merokok,Tidak,500,Tidak,Tidak,Tidak,22.51,3,13,6,Kadang-kadang,Tidak pernah,6.5
+Lelaki,81,NoMCI,Berkahwin,0,Tidak Bersekolah,Merokok,Tidak,200,Tidak,Tidak,Tidak,21.42,2,9,6,Kadang-kadang,Tidak pernah,7
+Lelaki,76,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1000,Ya,Ya,Tidak,24.88,2,13,6,Kadang-kadang,Kerap,6.5
+Lelaki,88,NoMCI,Bercerai/Berpisah,0,Tidak Bersekolah,Bekas perokok,Tidak,1350,Tidak,Tidak,Tidak,25.46,1,3,6,Tidak pernah,Tidak pernah,4
+Lelaki,85,NoMCI,Balu/Duda,6,Sekolah Rendah,Merokok,Tidak,1000,Tidak,Tidak,Tidak,23.44,2,14,6,Kadang-kadang,Kerap,5
+Perempuan,75,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,500,Tidak,Tidak,Tidak,28.44,3,14,6,Tidak pernah,Tidak pernah,5.5
+Perempuan,76,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,620,Tidak,Ya,Ya,25.85,1,14,6,Kadang-kadang,Kerap,6
+Lelaki,80,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,100,Ya,Tidak,Tidak,24.17,4,8,6,Kadang-kadang,Kerap,6
+Perempuan,76,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1000,Ya,Tidak,Ya,25.31,3,14,6,Tidak pernah,Tidak pernah,5
+Lelaki,79,NoMCI,Balu/Duda,5,Sekolah Rendah,Tidak merokok,Tidak,2000,Tidak,Tidak,Tidak,24.82,0,13,6,Kadang-kadang,Kerap,6.5
+Perempuan,87,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,300,Ya,Tidak,Tidak,23.69,3,12,6,Tidak pernah,Tidak pernah,5.5
+Perempuan,81,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,100,Tidak,Tidak,Tidak,22.46,1,12,6,Tidak pernah,Kerap,5
+Perempuan,81,NoMCI,Balu/Duda,3,Sekolah Rendah,Tidak merokok,Tidak,100,Tidak,Tidak,Tidak,20.96,5,10,6,Tidak pernah,Kerap,5.5
+Perempuan,81,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,300,Ya,Tidak,Tidak,25.79,7,9,6,Tidak pernah,Tidak pernah,6
+Lelaki,78,NoMCI,Bercerai/Berpisah,6,Sekolah Rendah,Tidak merokok,Tidak,2000,Tidak,Tidak,Tidak,17.43,0,12,6,Kadang-kadang,Tidak pernah,6.5
+Lelaki,72,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Merokok,Tidak,800,Tidak,Tidak,Tidak,21.74,2,12,6,Kadang-kadang,Tidak pernah,6.5
+Perempuan,75,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,100,Ya,Tidak,Tidak,26.17,13,14,6,Kadang-kadang,Tidak pernah,5
+Perempuan,86,NoMCI,Balu/Duda,0,Tidak Bersekolah,Bekas perokok,Tidak,100,Ya,Tidak,Ya,15.97,1,10,6,Tidak pernah,Tidak pernah,4.5
+Lelaki,75,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,900,Tidak,Tidak,Tidak,26.08,1,13,6,Kadang-kadang,Tidak pernah,6
+Perempuan,84,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,300,Ya,Tidak,Tidak,22.61,3,8,6,Tidak pernah,Tidak pernah,5.5
+Perempuan,79,NoMCI,Balu/Duda,4,Sekolah Rendah,Tidak merokok,Tidak,200,Ya,Tidak,Tidak,33.35,2,10,6,Tidak pernah,Tidak pernah,6.5
+Perempuan,82,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,100,Tidak,Tidak,Tidak,23.02,2,13,6,Tidak pernah,Tidak pernah,4
+Perempuan,76,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,300,Tidak,Tidak,Ya,22.96,3,10,6,Kadang-kadang,Tidak pernah,6
+Perempuan,76,NoMCI,Bercerai/Berpisah,6,Sekolah Rendah,Tidak merokok,Tidak,100,Ya,Tidak,Tidak,24.47,2,12,6,Tidak pernah,Tidak pernah,6.5
+Lelaki,81,NoMCI,Berkahwin,0,Tidak Bersekolah,Bekas perokok,Tidak,1000,Ya,Tidak,Tidak,30.43,0,8,6,Kerap,Tidak pernah,4
+Perempuan,87,NoMCI,Balu/Duda,13,Sijil/Diploma/Ijazah/Sarjana/PhD,Merokok,Tidak,100,Tidak,Tidak,Tidak,25.11,2,14,6,Kadang-kadang,Tidak pernah,6
+Lelaki,82,NoMCI,Berkahwin,3,Sekolah Rendah,Bekas perokok,Tidak,300,Ya,Tidak,Tidak,20.95,3,14,6,Tidak pernah,Tidak pernah,5.5
+Lelaki,88,NoMCI,Berkahwin,5,Sekolah Rendah,Merokok,Tidak,200,Ya,Tidak,Tidak,25.88,4,12,6,Tidak pernah,Tidak pernah,5.5
+Lelaki,73,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Merokok,Tidak,500,Tidak,Ya,Tidak,27.90,2,14,6,Kadang-kadang,Kerap,6.5
+Lelaki,85,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,200,Ya,Ya,Ya,23.80,1,14,6,Kadang-kadang,Kerap,6.5
+Perempuan,80,NoMCI,Berkahwin,5,Sekolah Rendah,Tidak merokok,Tidak,500,Ya,Tidak,Tidak,28.00,1,14,6,Kadang-kadang,Tidak pernah,6
+Lelaki,78,NoMCI,Berkahwin,3,Sekolah Rendah,Bekas perokok,Tidak,600,Ya,Tidak,Ya,23.53,2,14,6,Tidak pernah,Kerap,5
+Lelaki,77,NoMCI,Berkahwin,6,Sekolah Rendah,Bekas perokok,Tidak,380,Ya,Tidak,Tidak,28.73,0,12,6,Kadang-kadang,Tidak pernah,7
+Perempuan,75,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,700,Tidak,Tidak,Tidak,25.22,2,14,6,Tidak pernah,Kerap,4
+Lelaki,76,NoMCI,Balu/Duda,6,Sekolah Rendah,Merokok,Tidak,300,Ya,Tidak,Tidak,21.58,0,11,6,Tidak pernah,Kerap,6
+Lelaki,78,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Merokok,Tidak,2050,Tidak,Tidak,Tidak,25.73,7,14,6,Kadang-kadang,Tidak pernah,6.5
+Perempuan,76,NoMCI,Berkahwin,7,Sekolah Rendah,Tidak merokok,Tidak,0,Ya,Tidak,Tidak,28.77,3,12,6,Tidak pernah,Kerap,5.5
+Perempuan,77,NoMCI,Berkahwin,7,Sekolah Rendah,Tidak merokok,Tidak,0,Tidak,Tidak,Tidak,24.29,1,11,6,Tidak pernah,Kerap,6
+Perempuan,77,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,550,Ya,Tidak,Ya,28.57,4,10,6,Tidak pernah,Tidak pernah,6
+Lelaki,88,NoMCI,Berkahwin,5,Sekolah Rendah,Merokok,Tidak,2500,Tidak,Tidak,Tidak,21.25,1,12,6,Kerap,Kerap,6.5
+Perempuan,81,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,300,Tidak,Tidak,Tidak,20.82,4,8,6,Kadang-kadang,Tidak pernah,5.5
+Lelaki,78,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,400,Tidak,Tidak,Tidak,19.69,0,11,6,Kadang-kadang,Kerap,6
+Perempuan,82,NoMCI,Balu/Duda,4,Sekolah Rendah,Tidak merokok,Tidak,300,Ya,Tidak,Tidak,25.02,4,11,6,Tidak pernah,Kerap,4.5
+Lelaki,82,NoMCI,Berkahwin,2,Sekolah Rendah,Merokok,Tidak,800,Tidak,Ya,Tidak,24.80,1,14,6,Kadang-kadang,Kerap,6.5
+Lelaki,74,NoMCI,Berkahwin,3,Sekolah Rendah,Bekas perokok,Tidak,100,Tidak,Tidak,Tidak,25.17,2,12,6,Kadang-kadang,Kerap,6
+Lelaki,74,NoMCI,Berkahwin,6,Sekolah Rendah,Bekas perokok,Tidak,500,Tidak,Tidak,Tidak,19.99,0,11,6,Kadang-kadang,Tidak pernah,6
+Lelaki,75,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Merokok,Tidak,400,Ya,Tidak,Tidak,19.73,5,14,6,Kadang-kadang,Kadang-kadang,6.5
+Lelaki,85,NoMCI,Berkahwin,3,Sekolah Rendah,Merokok,Tidak,0,Ya,Tidak,Tidak,21.75,1,12,6,Tidak pernah,Tidak pernah,6
+Lelaki,72,NoMCI,Berkahwin,3,Sekolah Rendah,Bekas perokok,Tidak,1000,Tidak,Ya,Ya,29.60,0,14,6,Kadang-kadang,Kerap,6.5
+Lelaki,81,NoMCI,Berkahwin,6,Sekolah Rendah,Bekas perokok,Tidak,500,Tidak,Tidak,Tidak,24.58,3,14,6,Kadang-kadang,Tidak pernah,7
+Perempuan,85,NoMCI,Balu/Duda,3,Sekolah Rendah,Tidak merokok,Tidak,1000,Ya,Tidak,Tidak,23.27,1,13,6,Tidak pernah,Tidak pernah,7
+Lelaki,77,NoMCI,Berkahwin,6,Sekolah Rendah,Bekas perokok,Tidak,500,Ya,Tidak,Tidak,21.23,0,13,6,Kadang-kadang,Tidak pernah,5
+Lelaki,72,NoMCI,Bercerai/Berpisah,7,Sekolah Rendah,Tidak merokok,Tidak,550,Tidak,Tidak,Tidak,21.75,0,14,6,Kadang-kadang,Tidak pernah,6.5
+Perempuan,81,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,1300,Ya,Tidak,Tidak,21.35,2,13,6,Kadang-kadang,Tidak pernah,6.5
+Perempuan,73,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,350,Tidak,Tidak,Tidak,24.84,3,13,6,Kadang-kadang,Tidak pernah,5.5
+Perempuan,78,NoMCI,Berkahwin,3,Sekolah Rendah,Tidak merokok,Tidak,200,Tidak,Ya,Tidak,24.77,3,14,6,Tidak pernah,Tidak pernah,6.5
+Lelaki,77,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,400,Tidak,Tidak,Tidak,25.87,0,14,6,Tidak pernah,Kerap,7
+Lelaki,80,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,300,Ya,Tidak,Tidak,25.39,3,14,6,Kadang-kadang,Tidak pernah,6.5
+Perempuan,87,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,250,Ya,Ya,Tidak,25.04,0,12,6,Tidak pernah,Tidak pernah,6
+Perempuan,98,NoMCI,Berkahwin,0,Tidak Bersekolah,Merokok,Tidak,300,Tidak,Ya,Tidak,28.34,4,13,6,Tidak pernah,Tidak pernah,7
+Lelaki,75,NoMCI,Berkahwin,6,Sekolah Rendah,Bekas perokok,Tidak,700,Tidak,Ya,Tidak,21.50,1,12,6,Kadang-kadang,Kerap,7
+Perempuan,85,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,300,Tidak,Tidak,Tidak,26.46,1,12,6,Tidak pernah,Tidak pernah,5
+Perempuan,94,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,600,Ya,Tidak,Tidak,23.76,4,7,6,Tidak pernah,Tidak pernah,7.5
+Perempuan,79,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,700,Tidak,Ya,Ya,31.76,2,13,6,Kadang-kadang,Tidak pernah,6
+Lelaki,80,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1000,Ya,Tidak,Ya,28.05,0,14,6,Kadang-kadang,Kerap,6.5
+Lelaki,84,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,1000,Ya,Tidak,Tidak,24.26,2,14,6,Kadang-kadang,Tidak pernah,6
+Lelaki,80,NoMCI,Berkahwin,6,Sekolah Rendah,Bekas perokok,Tidak,300,Ya,Tidak,Tidak,28.08,2,7,6,Tidak pernah,Tidak pernah,4.5
+Lelaki,80,NoMCI,Bercerai/Berpisah,9,Sekolah Menengah/PMR/SPM,Merokok,Tidak,750,Tidak,Tidak,Tidak,23.37,2,13,6,Kadang-kadang,Tidak pernah,6.5
+Lelaki,84,NoMCI,Berkahwin,0,Tidak Bersekolah,Merokok,Tidak,100,Ya,Tidak,Tidak,27.03,2,11,6,Kadang-kadang,Tidak pernah,6.5
+Perempuan,79,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,100,Ya,Tidak,Ya,24.65,4,11,6,Tidak pernah,Tidak pernah,7.5
+Perempuan,76,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,2000,Tidak,Tidak,Tidak,25.17,4,13,6,Tidak pernah,Tidak pernah,
+Lelaki,91,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,500,Ya,Tidak,Tidak,27.13,4,3,6,Tidak pernah,Tidak pernah,6
+Lelaki,72,NoMCI,Berkahwin,13,Sijil/Diploma/Ijazah/Sarjana/PhD,Merokok,Tidak,2200,Ya,Tidak,Tidak,28.92,2,13,6,Kadang-kadang,Kerap,4.5
+Lelaki,78,NoMCI,Berkahwin,3,Sekolah Rendah,Merokok,Tidak,300,Tidak,Tidak,Tidak,20.99,2,13,6,Kadang-kadang,Tidak pernah,6.5
+Lelaki,80,NoMCI,Berkahwin,5,Sekolah Rendah,Tidak merokok,Tidak,100,Tidak,Tidak,Tidak,21.00,3,11,6,Tidak pernah,Kerap,6.5
+Lelaki,72,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Bekas perokok,Tidak,1500,Ya,Tidak,Ya,26.22,2,14,6,Kadang-kadang,Tidak pernah,4.5
+Lelaki,76,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Bekas perokok,Tidak,1650,Tidak,Tidak,Tidak,28.20,2,14,6,Kadang-kadang,Tidak pernah,6.5
+Perempuan,86,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,800,Ya,Tidak,Tidak,24.97,2,10,6,Tidak pernah,Tidak pernah,6
+Perempuan,82,NoMCI,Balu/Duda,3,Sekolah Rendah,Tidak merokok,Tidak,400,Ya,Ya,Ya,29.33,2,13,6,Tidak pernah,Tidak pernah,5.5
+Lelaki,81,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,960,Tidak,Tidak,Tidak,19.47,2,13,6,Kadang-kadang,Tidak pernah,7
+Lelaki,81,NoMCI,Berkahwin,6,Sekolah Rendah,Bekas perokok,Tidak,2500,Ya,Ya,Tidak,25.80,4,13,6,Kadang-kadang,Tidak pernah,6
+Lelaki,79,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,400,Ya,Tidak,Tidak,22.20,1,14,6,Kadang-kadang,Tidak pernah,6.5
+Perempuan,84,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,210,Tidak,Tidak,Tidak,23.33,4,10,6,Tidak pernah,Tidak pernah,7
+Lelaki,101,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,50,Ya,Tidak,Tidak,27.84,3,10,6,Tidak pernah,Tidak pernah,6
+Lelaki,81,NoMCI,Berkahwin,6,Sekolah Rendah,Bekas perokok,Tidak,1800,Tidak,Tidak,Tidak,26.62,5,13,6,Kadang-kadang,Kerap,5.5
+Lelaki,79,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1500,Tidak,Tidak,Tidak,31.97,2,13,6,Kadang-kadang,Tidak pernah,7.5
+Lelaki,85,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,2500,Ya,Tidak,Ya,24.17,2,12,6,Kadang-kadang,Kerap,6
+Lelaki,79,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,300,Ya,Tidak,Tidak,25.84,3,14,6,Kadang-kadang,Tidak pernah,6.5
+Lelaki,88,NoMCI,Balu/Duda,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1000,Tidak,Tidak,Tidak,20.98,2,12,6,Tidak pernah,Tidak pernah,6.5
+Perempuan,72,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,1300,Tidak,Tidak,Tidak,25.16,2,12,6,Tidak pernah,Kadang-kadang,5
+Lelaki,76,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,1440,Tidak,Tidak,Tidak,27.05,3,12,6,Kadang-kadang,Tidak pernah,6.5
+Lelaki,80,NoMCI,Balu/Duda,2,Sekolah Rendah,Merokok,Tidak,400,Ya,Tidak,Tidak,26.43,3,13,6,Tidak pernah,Kerap,4
+Perempuan,83,NoMCI,Balu/Duda,4,Sekolah Rendah,Tidak merokok,Tidak,200,Tidak,Tidak,Tidak,18.25,2,9,6,Tidak pernah,Tidak pernah,6.5
+Perempuan,76,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,500,Ya,Tidak,Tidak,24.39,0,14,6,Kadang-kadang,Tidak pernah,6
+Lelaki,85,NoMCI,Berkahwin,0,Tidak Bersekolah,Merokok,Tidak,800,Ya,Tidak,Tidak,19.04,4,13,6,Kadang-kadang,Tidak pernah,4.5
+Lelaki,77,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,900,Ya,Ya,Tidak,27.59,3,14,6,Kadang-kadang,Tidak pernah,6.5
+Perempuan,88,NoMCI,Balu/Duda,2,Sekolah Rendah,Tidak merokok,Tidak,1300,Ya,Tidak,Tidak,28.93,2,11,6,Tidak pernah,Tidak pernah,8
+Lelaki,81,NoMCI,Berkahwin,6,Sekolah Rendah,Bekas perokok,Tidak,300,Ya,Tidak,Tidak,27.17,3,11,6,Kerap,Tidak pernah,8
+Perempuan,76,NoMCI,Berkahwin,4,Sekolah Rendah,Merokok,Tidak,100,Ya,Tidak,Tidak,20.31,5,12,6,Kadang-kadang,Kadang-kadang,6.5
+Perempuan,81,NoMCI,Berkahwin,3,Sekolah Rendah,Tidak merokok,Tidak,200,Ya,Tidak,Tidak,22.70,3,9,6,Kadang-kadang,Tidak pernah,6
+Perempuan,87,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,200,Tidak,Tidak,Tidak,21.96,5,6,6,Tidak pernah,Tidak pernah,5
+Perempuan,81,NoMCI,Berkahwin,3,Tidak Bersekolah,Tidak merokok,Tidak,550,Ya,Tidak,Tidak,27.26,9,11,6,Tidak pernah,Kerap,7.5
+Lelaki,82,NoMCI,Berkahwin,3,Sekolah Rendah,Merokok,Tidak,250,Tidak,Tidak,Tidak,26.81,4,14,6,Kadang-kadang,Tidak pernah,6.5
+Lelaki,77,NoMCI,Berkahwin,1,Sekolah Rendah,Tidak merokok,Tidak,900,Tidak,Ya,Ya,27.64,0,14,6,Kadang-kadang,Tidak pernah,5
+Lelaki,83,NoMCI,Berkahwin,2,Sekolah Rendah,Bekas perokok,Tidak,1000,Tidak,Tidak,Ya,22.53,3,12,6,Kadang-kadang,Tidak pernah,3.5
+Perempuan,73,NoMCI,Balu/Duda,3,Sekolah Rendah,Tidak merokok,Tidak,500,Tidak,Tidak,Tidak,18.91,1,12,6,Kadang-kadang,Tidak pernah,6
+Lelaki,72,NoMCI,Berkahwin,2,Sekolah Rendah,Merokok,Tidak,300,Tidak,Ya,Tidak,21.32,2,12,6,Kadang-kadang,Tidak pernah,6.5
+Lelaki,83,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Merokok,Tidak,300,Ya,Tidak,Tidak,25.49,3,11,6,Kadang-kadang,Kerap,6
+Perempuan,75,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,300,Tidak,Tidak,Tidak,23.70,0,12,6,Kadang-kadang,Tidak pernah,6.5
+Perempuan,72,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,120,Ya,Tidak,Ya,29.72,2,12,6,Kadang-kadang,Tidak pernah,4.5
+Perempuan,76,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,150,Tidak,Tidak,Tidak,28.81,1,12,6,Kadang-kadang,Tidak pernah,7.5
+Perempuan,73,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,900,Ya,Ya,Ya,27.38,2,14,6,Tidak pernah,Kadang-kadang,4.5
+Perempuan,81,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,300,Ya,Ya,Tidak,27.08,2,14,6,Kadang-kadang,Kerap,6.5
+Perempuan,77,NoMCI,Balu/Duda,2,Sekolah Rendah,Tidak merokok,Tidak,200,Tidak,Tidak,Tidak,27.17,3,9,6,Tidak pernah,Tidak pernah,3.5
+Lelaki,82,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Bekas perokok,Tidak,1000,Tidak,Tidak,Tidak,24.01,1,14,6,Kadang-kadang,Tidak pernah,7
+Perempuan,79,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,500,Tidak,Tidak,Tidak,17.03,1,10,6,Tidak pernah,Kerap,7.5
+Lelaki,86,NoMCI,Berkahwin,1,Sekolah Rendah,Tidak merokok,Tidak,300,Ya,Ya,Tidak,25.24,1,11,6,Kadang-kadang,Tidak pernah,6
+Lelaki,84,NoMCI,Berkahwin,6,Sekolah Rendah,Bekas perokok,Tidak,800,Ya,Ya,Tidak,35.82,4,11,6,Tidak pernah,Kerap,6.5
+Perempuan,77,NoMCI,Berkahwin,1,Sekolah Rendah,Tidak merokok,Tidak,900,Ya,Tidak,Ya,30.46,2,5,6,Tidak pernah,Tidak pernah,3.5
+Perempuan,79,NoMCI,Balu/Duda,0,Tidak Bersekolah,Bekas perokok,Tidak,300,Tidak,Tidak,Tidak,13.51,2,12,6,Tidak pernah,Tidak pernah,6.5
+Lelaki,72,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Merokok,Tidak,600,Ya,Ya,Ya,25.47,1,14,6,Kadang-kadang,Tidak pernah,5.5
+Lelaki,76,NoMCI,Berkahwin,11,Sekolah Menengah/PMR/SPM,Merokok,Tidak,1000,Tidak,Ya,Ya,26.31,2,13,6,Kadang-kadang,Kerap,6.5
+Lelaki,80,NoMCI,Berkahwin,0,Tidak Bersekolah,Merokok,Tidak,600,Tidak,Tidak,Tidak,22.80,2,13,6,Kadang-kadang,Tidak pernah,5
+Perempuan,72,NoMCI,Berkahwin,2,Sekolah Rendah,Tidak merokok,Tidak,250,Tidak,Tidak,Tidak,29.80,9,12,6,Tidak pernah,Tidak pernah,5
+Lelaki,81,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,500,Tidak,Tidak,Tidak,22.62,1,13,6,Kadang-kadang,Kerap,7.5
+Perempuan,77,NoMCI,Berkahwin,5,Sekolah Rendah,Tidak merokok,Tidak,1000,Ya,Ya,Tidak,25.24,2,14,6,Kadang-kadang,Kerap,7
+Perempuan,73,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,3500,Ya,Tidak,Tidak,28.66,4,13,6,Kadang-kadang,Kerap,7
+Lelaki,79,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,1000,Tidak,Tidak,Ya,29.27,0,12,6,Kerap,Kerap,7
+Lelaki,81,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,1100,Tidak,Tidak,Tidak,24.23,2,13,6,Kerap,Kadang-kadang,6.5
+Perempuan,89,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,400,Tidak,Tidak,Tidak,26.91,0,11,6,Tidak pernah,Tidak pernah,6.5
+Lelaki,85,NoMCI,Berkahwin,3,Sekolah Rendah,Tidak merokok,Tidak,200,Ya,Tidak,Tidak,21.11,1,12,6,Tidak pernah,Tidak pernah,6.5
+Lelaki,78,NoMCI,Berkahwin,3,Sekolah Rendah,Merokok,Tidak,700,Ya,Tidak,Tidak,21.40,1,12,6,Kadang-kadang,Kerap,6
+Perempuan,77,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,500,Ya,Ya,Ya,32.68,6,13,6,Tidak pernah,Tidak pernah,7
+Lelaki,91,NoMCI,Berkahwin,3,Sekolah Rendah,Tidak merokok,Tidak,600,Tidak,Tidak,Tidak,26.25,2,14,6,Tidak pernah,Kerap,6
+Lelaki,72,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,750,Ya,Tidak,Tidak,24.09,2,14,6,Kadang-kadang,Kerap,7
+Lelaki,84,NoMCI,Balu/Duda,4,Sekolah Rendah,Tidak merokok,Tidak,2000,Tidak,Tidak,Tidak,23.35,3,10,6,Tidak pernah,Kerap,4
+Lelaki,75,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,700,Tidak,Tidak,Tidak,27.44,1,11,6,Tidak pernah,Tidak pernah,6.5
+Lelaki,77,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,650,Ya,Tidak,Tidak,25.20,4,13,6,Kerap,Kerap,6.5
+Lelaki,81,NoMCI,Berkahwin,6,Sekolah Rendah,Bekas perokok,Tidak,1000,Tidak,Tidak,Tidak,19.16,2,6,6,Tidak pernah,Tidak pernah,4
+Perempuan,88,NoMCI,Balu/Duda,0,Tidak Bersekolah,Merokok,Tidak,300,Tidak,Tidak,Tidak,16.60,3,5,6,Tidak pernah,Kerap,7
+Perempuan,75,NoMCI,Berkahwin,1,Sekolah Rendah,Tidak merokok,Tidak,120,Ya,Tidak,Tidak,28.90,4,3,6,Tidak pernah,Tidak pernah,5
+Lelaki,87,NoMCI,Berkahwin,5,Sekolah Rendah,Merokok,Tidak,350,Tidak,Tidak,Tidak,23.21,0,12,6,Tidak pernah,Tidak pernah,5
+Lelaki,72,NoMCI,Berkahwin,6,Sekolah Rendah,Bekas perokok,Tidak,900,Tidak,Ya,Tidak,23.77,1,14,6,Kadang-kadang,Tidak pernah,5.5
+Lelaki,82,NoMCI,Berkahwin,2,Sekolah Rendah,Merokok,Tidak,300,Tidak,Tidak,Ya,21.67,0,14,6,Kadang-kadang,Tidak pernah,6.5
+Perempuan,81,NoMCI,Balu/Duda,2,Sekolah Rendah,Tidak merokok,Tidak,210,Tidak,Tidak,Tidak,15.32,0,9,6,Tidak pernah,Tidak pernah,6
+Perempuan,89,NoMCI,Bercerai/Berpisah,0,Tidak Bersekolah,Merokok,Tidak,0,Tidak,Tidak,Tidak,14.16,12,10,6,Tidak pernah,Tidak pernah,6.5
+Lelaki,77,NoMCI,Berkahwin,2,Sekolah Rendah,Tidak merokok,Tidak,1000,Ya,Tidak,Ya,24.72,3,14,6,Tidak pernah,Tidak pernah,6.5
+Perempuan,78,NoMCI,Berkahwin,5,Sekolah Rendah,Tidak merokok,Tidak,250,Ya,Ya,Tidak,24.76,1,11,6,Tidak pernah,Kerap,7
+Lelaki,76,NoMCI,Berkahwin,5,Sekolah Rendah,Merokok,Tidak,500,Tidak,Tidak,Ya,20.37,2,13,6,Kadang-kadang,Tidak pernah,6.5
+Perempuan,81,NoMCI,Berkahwin,1,Sekolah Rendah,Tidak merokok,Tidak,1000,Tidak,Tidak,Tidak,21.29,1,12,6,Kadang-kadang,Tidak pernah,6.5
+Lelaki,73,NoMCI,Berkahwin,0,Tidak Bersekolah,Bekas perokok,Tidak,300,Tidak,Tidak,Tidak,25.56,6,11,6,Tidak pernah,Tidak pernah,5.5
+Lelaki,84,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,300,Tidak,Tidak,Tidak,17.59,3,11,6,Kadang-kadang,Tidak pernah,6.5
+Perempuan,75,NoMCI,Berkahwin,7,Sekolah Rendah,Tidak merokok,Tidak,500,Tidak,Tidak,Tidak,27.10,1,14,6,Tidak pernah,Tidak pernah,6
+Lelaki,75,NoMCI,Berkahwin,5,Sekolah Rendah,Merokok,Tidak,200,Tidak,Tidak,Tidak,18.79,0,13,6,Kadang-kadang,Tidak pernah,6.5
+Lelaki,78,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,500,Tidak,Tidak,Tidak,23.91,1,10,6,Kadang-kadang,Tidak pernah,6
+Lelaki,84,NoMCI,Berkahwin,0,Tidak Bersekolah,Merokok,Tidak,150,Tidak,Tidak,Tidak,21.91,2,11,6,Tidak pernah,Tidak pernah,5.5
+Perempuan,90,NoMCI,Balu/Duda,5,Sekolah Rendah,Tidak merokok,Tidak,50,Tidak,Tidak,Tidak,16.20,6,4,6,Tidak pernah,Tidak pernah,6.5
+Lelaki,79,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,600,Ya,Tidak,Tidak,32.69,1,14,6,Kadang-kadang,Tidak pernah,6.5
+Lelaki,81,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,1200,Tidak,Tidak,Ya,27.26,3,11,6,Kadang-kadang,Tidak pernah,6
+Lelaki,88,NoMCI,Berkahwin,3,Sekolah Rendah,Merokok,Tidak,200,Tidak,Tidak,Tidak,16.71,2,10,6,Kadang-kadang,Tidak pernah,6
+Lelaki,87,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,1300,Tidak,Tidak,Tidak,25.79,1,13,6,Kadang-kadang,Tidak pernah,6
+Lelaki,79,NoMCI,Berkahwin,2,Sekolah Rendah,Tidak merokok,Tidak,2000,Tidak,Tidak,Ya,26.45,5,12,6,Tidak pernah,Kerap,7
+Lelaki,81,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,1000,Ya,Ya,Tidak,22.11,8,6,6,Tidak pernah,Tidak pernah,5.5
+Lelaki,72,NoMCI,Berkahwin,12,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,900,Ya,Tidak,Tidak,30.67,3,13,6,Tidak pernah,Tidak pernah,6
+Perempuan,76,NoMCI,Berkahwin,4,Sekolah Rendah,Tidak merokok,Tidak,100,Tidak,Tidak,Tidak,22.67,4,10,6,Tidak pernah,Tidak pernah,5.5
+Lelaki,76,NoMCI,Berkahwin,5,Sekolah Rendah,Merokok,Tidak,301,Tidak,Tidak,Tidak,19.58,7,11,6,Kadang-kadang,Tidak pernah,4
+Perempuan,91,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,1000,Ya,Tidak,Tidak,20.00,3,6,6,Tidak pernah,Tidak pernah,6.5
+Lelaki,83,NoMCI,Balu/Duda,3,Sekolah Rendah,Merokok,Tidak,300,Tidak,Tidak,Tidak,22.92,6,5,6,Tidak pernah,Tidak pernah,5
+Lelaki,75,NoMCI,Berkahwin,9,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,500,Ya,Ya,Ya,28.15,1,13,6,Tidak pernah,Tidak pernah,4.5
+Perempuan,80,NoMCI,Berkahwin,10,Sekolah Menengah/PMR/SPM,Tidak merokok,Tidak,1200,Tidak,Tidak,Tidak,24.74,1,14,6,Kadang-kadang,Kerap,8
+Lelaki,93,NoMCI,Balu/Duda,0,Tidak Bersekolah,Merokok,Tidak,1050,Tidak,Tidak,Tidak,24.67,1,13,6,Kadang-kadang,Tidak pernah,6.5
+Perempuan,74,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,350,Tidak,Tidak,Tidak,22.49,6,14,6,Kadang-kadang,Tidak pernah,5.5
+Perempuan,88,NoMCI,Balu/Duda,0,Tidak Bersekolah,Merokok,Tidak,300,Tidak,Tidak,Tidak,27.56,1,13,6,Tidak pernah,Tidak pernah,6.5
+Perempuan,81,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,500,Ya,Tidak,Tidak,21.31,9,12,6,Kadang-kadang,Tidak pernah,6
+Lelaki,79,NoMCI,Berkahwin,4,Sekolah Rendah,Merokok,Tidak,400,Tidak,Tidak,Tidak,21.88,2,13,6,Kadang-kadang,Tidak pernah,6.5
+Perempuan,87,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,320,Tidak,Tidak,Tidak,24.93,3,10,6,Tidak pernah,Tidak pernah,5
+Lelaki,88,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,500,Ya,Tidak,Tidak,22.08,3,12,6,Tidak pernah,Tidak pernah,8
+Lelaki,81,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,300,Tidak,Tidak,Tidak,19.22,2,13,6,Kadang-kadang,Tidak pernah,7.5
+Lelaki,78,NoMCI,Berkahwin,8,Sekolah Rendah,Bekas perokok,Tidak,400,Tidak,Tidak,Tidak,26.87,5,14,6,Kadang-kadang,Tidak pernah,7.5
+Lelaki,78,NoMCI,Berkahwin,16,Sijil/Diploma/Ijazah/Sarjana/PhD,Merokok,Tidak,800,Tidak,Tidak,Tidak,27.08,2,13,6,Kadang-kadang,Tidak pernah,6.5
+Lelaki,88,NoMCI,Berkahwin,3,Sekolah Rendah,Merokok,Tidak,900,Ya,Tidak,Ya,17.73,1,11,6,Kadang-kadang,Tidak pernah,8
+Perempuan,84,NoMCI,Berkahwin,0,Tidak Bersekolah,Bekas perokok,Tidak,50,Ya,Tidak,Tidak,33.98,0,12,6,Kadang-kadang,Tidak pernah,6.5
+Lelaki,81,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,600,Tidak,Tidak,Ya,21.57,1,14,6,Kadang-kadang,Tidak pernah,6.5
+Perempuan,75,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,400,Ya,Ya,Tidak,36.07,2,13,6,Tidak pernah,Tidak pernah,6.5
+Lelaki,84,NoMCI,Berkahwin,0,Tidak Bersekolah,Bekas perokok,Tidak,300,Tidak,Tidak,Tidak,19.86,1,6,6,Tidak pernah,Tidak pernah,5.5
+Perempuan,76,NoMCI,Balu/Duda,3,Sekolah Rendah,Tidak merokok,Tidak,70,Ya,Tidak,Tidak,28.15,3,12,6,Kadang-kadang,Kadang-kadang,6
+Lelaki,74,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,1200,Ya,Tidak,Ya,26.54,1,14,6,Kadang-kadang,Tidak pernah,5.5
+Lelaki,96,NoMCI,Berkahwin,1,Sekolah Rendah,Merokok,Tidak,100,Tidak,Tidak,Tidak,21.74,1,2,6,Tidak pernah,Tidak pernah,5.5
+Lelaki,73,NoMCI,Berkahwin,13,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Tidak,6000,Tidak,Ya,Ya,25.14,0,14,6,Kadang-kadang,Kerap,5.5
+Lelaki,82,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,1000,Ya,Tidak,Tidak,21.32,1,13,6,Kadang-kadang,Tidak pernah,6
+Lelaki,77,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,1000,Tidak,Tidak,Tidak,18.51,1,13,6,Kadang-kadang,Kadang-kadang,5
+Lelaki,80,NoMCI,Berkahwin,6,Sekolah Rendah,Tidak merokok,Tidak,350,Tidak,Tidak,Tidak,22.27,2,9,6,Tidak pernah,Kerap,6.5
+Lelaki,81,NoMCI,Berkahwin,16,Sijil/Diploma/Ijazah/Sarjana/PhD,Tidak merokok,Tidak,1400,Ya,Tidak,Tidak,24.73,0,13,6,Tidak pernah,Tidak pernah,5.5
+Lelaki,83,NoMCI,Berkahwin,16,Sijil/Diploma/Ijazah/Sarjana/PhD,Merokok,Tidak,4000,Tidak,Tidak,Tidak,22.05,4,13,6,Kadang-kadang,Kerap,6
+Perempuan,74,NoMCI,Balu/Duda,6,Sekolah Rendah,Tidak merokok,Tidak,300,Ya,Ya,Tidak,19.17,1,11,6,Kadang-kadang,Kerap,6.5
+Perempuan,76,NoMCI,Berkahwin,0,Tidak Bersekolah,Tidak merokok,Tidak,300,Tidak,Ya,Tidak,20.89,2,8,6,Kadang-kadang,Tidak pernah,5.5
+Perempuan,85,NoMCI,Balu/Duda,0,Tidak Bersekolah,Tidak merokok,Tidak,100,Ya,Ya,Tidak,18.31,3,6,6,Kadang-kadang,Tidak pernah,5
+Lelaki,72,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,2000,Tidak,Tidak,Tidak,32.62,3,13,6,Kadang-kadang,Kadang-kadang,6.5
+Lelaki,72,NoMCI,Berkahwin,6,Sekolah Rendah,Merokok,Tidak,1350,Tidak,Tidak,Tidak,25.23,3,13,6,Kadang-kadang,Kadang-kadang,6.5
