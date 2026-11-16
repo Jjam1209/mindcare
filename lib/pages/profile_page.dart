@@ -20,6 +20,7 @@ class _ProfilePageState extends State<ProfilePage> {
   LifestyleDataData? _lifestyle;
   HistoryDataData? _history;
   AntropometriDataData? _antropometri;
+  double? _myMinddScore;
   bool _loading = true;
 
   @override
@@ -44,6 +45,7 @@ class _ProfilePageState extends State<ProfilePage> {
       _lifestyle = await db.getLifestyleData(ic);
       _history = await db.getHistoryData(ic);
       _antropometri = await db.getAntropometriData(ic);
+      _myMinddScore = await _latestMinddScore(db, ic);
 
       // ALWAYS sync from Firebase to get latest data
       try {
@@ -143,6 +145,112 @@ class _ProfilePageState extends State<ProfilePage> {
       print('Error loading profile data: $e');
       setState(() => _loading = false);
     }
+  }
+
+  Future<double?> _latestMinddScore(AppDatabase db, String ic) async {
+    try {
+      final assessments = await db.listAssessments(ic);
+      for (final row in assessments) {
+        if (row.assessment.kind == 'MYMINDD') return row.assessment.score;
+      }
+    } catch (_) {}
+    return CollectedData.myMindDietScore;
+  }
+
+  String _scoreNumber(double score) {
+    if (score == score.roundToDouble()) return score.round().toString();
+    return score.toStringAsFixed(1);
+  }
+
+  Widget _minddScore() {
+    final score = _myMinddScore;
+    final ratio = score == null ? 0.0 : (score / 11).clamp(0.0, 1.0);
+    return Container(
+      width: double.infinity,
+      padding: const EdgeInsets.fromLTRB(16, 16, 16, 16),
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(22),
+        gradient: const LinearGradient(
+          begin: Alignment.topLeft,
+          end: Alignment.bottomRight,
+          colors: [
+            Color(0xFF2F7EAB),
+            Color(0xFF3AA48F),
+            Color(0xFFE0A35A),
+          ],
+        ),
+        boxShadow: [
+          BoxShadow(
+            color: const Color(0xFF3AA48F).withValues(alpha: 0.28),
+            blurRadius: 18,
+            offset: const Offset(0, 8),
+          ),
+        ],
+      ),
+      child: Column(
+        children: [
+          Text(
+            L10n.of().yourMyMinddScore,
+            textAlign: TextAlign.center,
+            style: const TextStyle(
+              fontSize: 18,
+              height: 1.3,
+              fontWeight: FontWeight.w800,
+              color: Colors.white,
+            ),
+          ),
+          const SizedBox(height: 6),
+          if (score == null)
+            Text(
+              L10n.of().t('Not taken yet', 'Belum diambil'),
+              textAlign: TextAlign.center,
+              style: const TextStyle(
+                fontSize: 22,
+                height: 1.2,
+                fontWeight: FontWeight.w800,
+                color: Colors.white,
+              ),
+            )
+          else ...[
+            Text.rich(
+              TextSpan(
+                children: [
+                  TextSpan(
+                    text: _scoreNumber(score),
+                    style: const TextStyle(
+                      fontSize: 42,
+                      height: 1.05,
+                      fontWeight: FontWeight.w800,
+                      color: Colors.white,
+                    ),
+                  ),
+                  const TextSpan(
+                    text: ' / 11',
+                    style: TextStyle(
+                      fontSize: 22,
+                      height: 1.1,
+                      fontWeight: FontWeight.w800,
+                      color: Color(0xFFFFF3D6),
+                    ),
+                  ),
+                ],
+              ),
+              textAlign: TextAlign.center,
+            ),
+            const SizedBox(height: 12),
+            ClipRRect(
+              borderRadius: BorderRadius.circular(8),
+              child: LinearProgressIndicator(
+                value: ratio,
+                minHeight: 14,
+                backgroundColor: Colors.white.withValues(alpha: 0.35),
+                color: const Color(0xFFFFE08A),
+              ),
+            ),
+          ],
+        ],
+      ),
+    );
   }
 
   // Get BMI category based on Malaysian BMI Range Guide
@@ -251,7 +359,7 @@ class _ProfilePageState extends State<ProfilePage> {
                     const SizedBox(height: 18),
                     if (_loading)
                       const CircularProgressIndicator(color: brand)
-                    else
+                    else ...[
                       FittedBox(
                         fit: BoxFit.scaleDown,
                         child: Text(
@@ -266,7 +374,6 @@ class _ProfilePageState extends State<ProfilePage> {
                           ),
                         ),
                       ),
-                    if (!_loading) ...[
                       const SizedBox(height: 12),
                       Wrap(
                         alignment: WrapAlignment.center,
@@ -282,6 +389,8 @@ class _ProfilePageState extends State<ProfilePage> {
                           ),
                         ],
                       ),
+                      const SizedBox(height: 16),
+                      _minddScore(),
                     ],
                   ],
                 ),

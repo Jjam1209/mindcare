@@ -687,9 +687,13 @@ class _PredictionPageState extends State<PredictionPage>
       },
       child: Scaffold(
         appBar: AppBar(
-          title: Text(L10n.of().mciRiskAssessment),
-          backgroundColor: Colors.blue.shade700,
-          foregroundColor: Colors.white,
+          title: Text(
+            L10n.of().mciRiskAssessment,
+            style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 20),
+          ),
+          backgroundColor: Colors.white,
+          foregroundColor: const Color(0xFF14384F),
+          elevation: 0,
         ),
         body: Container(
           decoration: BoxDecoration(
@@ -834,8 +838,8 @@ class _PredictionPageState extends State<PredictionPage>
                                         Text(
                                           L10n.of().highRiskFactors,
                                           style: TextStyle(
-                                            fontSize: 16,
-                                            fontWeight: FontWeight.bold,
+                                            fontSize: 20,
+                                            fontWeight: FontWeight.w800,
                                             color: Colors.orange.shade900,
                                           ),
                                         ),
@@ -860,8 +864,9 @@ class _PredictionPageState extends State<PredictionPage>
                                                 child: Text(
                                                   factor,
                                                   style: TextStyle(
-                                                    fontSize: 14,
-                                                    fontWeight: FontWeight.w600,
+                                                    fontSize: 18,
+                                                    height: 1.35,
+                                                    fontWeight: FontWeight.w700,
                                                     color:
                                                         Colors.orange.shade900,
                                                   ),
@@ -1066,8 +1071,10 @@ class _PredictionPageState extends State<PredictionPage>
                                 child: Text(
                                   L10n.of().completeAllAssessmentsToReceiveTips,
                                   style: const TextStyle(
-                                    fontSize: 14,
-                                    color: Colors.grey,
+                                    fontSize: 18,
+                                    height: 1.4,
+                                    fontWeight: FontWeight.w600,
+                                    color: Color(0xFF14384F),
                                   ),
                                 ),
                               )
@@ -1179,9 +1186,10 @@ class _PredictionPageState extends State<PredictionPage>
             child: Text(
               label,
               style: const TextStyle(
-                fontSize: 16,
-                fontWeight: FontWeight.w500,
-                color: Colors.black87,
+                fontSize: 18,
+                height: 1.3,
+                fontWeight: FontWeight.w700,
+                color: Color(0xFF14384F),
               ),
             ),
           ),
@@ -1191,9 +1199,10 @@ class _PredictionPageState extends State<PredictionPage>
             child: Text(
               value,
               style: TextStyle(
-                fontSize: 16,
-                fontWeight: FontWeight.bold,
-                color: Colors.blue.shade700,
+                fontSize: 18,
+                height: 1.3,
+                fontWeight: FontWeight.w800,
+                color: Colors.blue.shade800,
               ),
               textAlign: TextAlign.end,
               maxLines: 5,
@@ -1251,8 +1260,9 @@ class _PredictionPageState extends State<PredictionPage>
                 Text(
                   title,
                   style: TextStyle(
-                    fontSize: 16,
-                    fontWeight: FontWeight.bold,
+                    fontSize: 20,
+                    height: 1.25,
+                    fontWeight: FontWeight.w800,
                     color: darkColor,
                   ),
                 ),
@@ -1260,9 +1270,10 @@ class _PredictionPageState extends State<PredictionPage>
                 Text(
                   description,
                   style: const TextStyle(
-                    fontSize: 14,
-                    color: Colors.black,
+                    fontSize: 18,
+                    color: Color(0xFF14384F),
                     height: 1.4,
+                    fontWeight: FontWeight.w600,
                   ),
                 ),
               ],
@@ -1450,11 +1461,10 @@ class _PercentageMeterWheel extends StatelessWidget {
                 child: Text(
                   riskLevelLabel.toUpperCase(),
                   style: const TextStyle(
-                    fontSize: 14,
+                    fontSize: 16,
                     fontWeight: FontWeight.w800,
-                    color: Colors
-                        .white, // White text on colored background for high contrast
-                    letterSpacing: 1.2,
+                    color: Colors.white,
+                    letterSpacing: 0.6,
                   ),
                 ),
               ),

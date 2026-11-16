@@ -558,15 +558,8 @@ class _PlantSceneState extends State<_PlantScene>
                         child: Stack(
                           alignment: Alignment.bottomCenter,
                           children: [
-                            const Positioned(
-                              bottom: 0,
-                              child: CustomPaint(
-                                size: Size(196, 96),
-                                painter: _PotPainter(),
-                              ),
-                            ),
                             Positioned(
-                              bottom: 62,
+                              bottom: 48,
                               child: CustomPaint(
                                 size: const Size(280, 236),
                                 painter: _PlantPainter(
@@ -580,6 +573,13 @@ class _PlantSceneState extends State<_PlantScene>
                                       .clamp(0.0, 1.0),
                                   gloss: gloss,
                                 ),
+                              ),
+                            ),
+                            const Positioned(
+                              bottom: 0,
+                              child: CustomPaint(
+                                size: Size(196, 96),
+                                painter: _PotPainter(),
                               ),
                             ),
                           ],

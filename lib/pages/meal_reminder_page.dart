@@ -155,14 +155,46 @@ class _MealReminderPageState extends State<MealReminderPage> {
         children: [
           Container(
             width: double.infinity,
-            padding: const EdgeInsets.all(16),
-            decoration: GoalUi.cardBox(),
+            padding: const EdgeInsets.fromLTRB(18, 18, 18, 18),
+            decoration: BoxDecoration(
+              color: Colors.white,
+              borderRadius: BorderRadius.circular(22),
+              border: Border.all(color: const Color(0xFFD7E8F0)),
+              boxShadow: GoalUi.softShadow,
+            ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
+                Row(
+                  children: [
+                    Container(
+                      width: 48,
+                      height: 48,
+                      decoration: BoxDecoration(
+                        color: const Color(0xFFE8F4FA),
+                        borderRadius: BorderRadius.circular(14),
+                      ),
+                      child: const Icon(
+                        Icons.alarm_rounded,
+                        color: GoalUi.brand,
+                        size: 28,
+                      ),
+                    ),
+                    const SizedBox(width: 12),
+                    Expanded(
+                      child: Text(
+                        '$_day · $_time',
+                        style: const TextStyle(
+                          fontSize: 20,
+                          fontWeight: FontWeight.w800,
+                          color: GoalUi.ink,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+                const SizedBox(height: 14),
                 Text(sentence, style: GoalUi.bodyStrong),
-                const SizedBox(height: 8),
-                Text('$_day · $_time', style: GoalUi.body),
                 const SizedBox(height: 12),
                 Text(
                   L10n.of().t(
@@ -222,9 +254,15 @@ class _MealReminderPageState extends State<MealReminderPage> {
             onPressed: _save,
             style: FilledButton.styleFrom(
               backgroundColor: GoalUi.brand,
-              minimumSize: const Size.fromHeight(56),
+              minimumSize: const Size.fromHeight(64),
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(16),
+              ),
             ),
-            child: Text('Save reminder', style: GoalUi.button),
+            child: Text(
+              L10n.of().t('Save reminder', 'Simpan peringatan'),
+              style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w800),
+            ),
           ),
         ],
       ),
@@ -253,7 +291,14 @@ class _MealReminderPageState extends State<MealReminderPage> {
             horizontal: 16,
             vertical: 18,
           ),
-          border: OutlineInputBorder(borderRadius: BorderRadius.circular(16)),
+          border: OutlineInputBorder(
+            borderRadius: BorderRadius.circular(16),
+            borderSide: const BorderSide(color: Color(0xFFD7E8F0)),
+          ),
+          enabledBorder: OutlineInputBorder(
+            borderRadius: BorderRadius.circular(16),
+            borderSide: const BorderSide(color: Color(0xFFD7E8F0), width: 1.4),
+          ),
         ),
         style: const TextStyle(
           fontSize: 20,

@@ -250,7 +250,7 @@ class _GoalSettingPageState extends State<GoalSettingPage> {
               children: [
                 const Text(
                   'Current intake',
-                  style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
+                  style: TextStyle(fontSize: 18, fontWeight: FontWeight.w800),
                 ),
                 const SizedBox(height: 6),
                 Text(
@@ -268,7 +268,7 @@ class _GoalSettingPageState extends State<GoalSettingPage> {
                   keepCurrent
                       ? 'You are already at the best approved serving. You can keep it.'
                       : 'Recommended serving',
-                  style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
+                  style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800),
                 ),
                 const SizedBox(height: 8),
                 if (recs.isEmpty)
@@ -621,27 +621,26 @@ class _StepHeader extends StatelessWidget {
               );
             },
           ),
-          const SizedBox(height: 10),
-          Row(
-            children: List.generate(5, (i) {
-              final isActive = i == active;
-              return Expanded(
-                child: AnimatedDefaultTextStyle(
-                  duration: const Duration(milliseconds: 250),
-                  style: TextStyle(
-                    fontSize: 14,
-                    height: 1.2,
-                    fontWeight: isActive ? FontWeight.w800 : FontWeight.w600,
-                    color: isActive ? GoalUi.brand : GoalUi.muted,
-                  ),
-                  child: Text(
-                    labels[i],
-                    textAlign: TextAlign.center,
-                    maxLines: 2,
-                  ),
-                ),
-              );
-            }),
+          const SizedBox(height: 12),
+          Text(
+            'Step ${active + 1} of 5',
+            textAlign: TextAlign.center,
+            style: const TextStyle(
+              fontSize: 16,
+              fontWeight: FontWeight.w700,
+              color: GoalUi.muted,
+            ),
+          ),
+          const SizedBox(height: 2),
+          Text(
+            labels[active],
+            textAlign: TextAlign.center,
+            style: const TextStyle(
+              fontSize: 22,
+              height: 1.2,
+              fontWeight: FontWeight.w800,
+              color: GoalUi.brand,
+            ),
           ),
         ],
       ),
@@ -955,7 +954,7 @@ class _ScoreListCard extends StatelessWidget {
                         Text(
                           period,
                           style: const TextStyle(
-                            fontSize: 16,
+                            fontSize: 18,
                             fontWeight: FontWeight.w700,
                             color: Color(0xFF5A6F7C),
                           ),
@@ -1315,10 +1314,10 @@ class _StepRecommendGoal extends StatelessWidget {
               Text(
                 group.shortDescription,
                 style: TextStyle(
-                  fontSize: 16,
+                  fontSize: 18,
                   height: 1.4,
                   color: Colors.grey.shade800,
-                  fontWeight: FontWeight.w500,
+                  fontWeight: FontWeight.w600,
                 ),
               ),
               if (otherIds.isNotEmpty) ...[
@@ -1326,9 +1325,9 @@ class _StepRecommendGoal extends StatelessWidget {
                 Text(
                   'Setting goal for:',
                   style: TextStyle(
-                    fontSize: 15,
-                    fontWeight: FontWeight.w600,
-                    color: Colors.grey.shade700,
+                    fontSize: 18,
+                    fontWeight: FontWeight.w700,
+                    color: Colors.grey.shade800,
                   ),
                 ),
                 const SizedBox(height: 8),
@@ -1389,9 +1388,9 @@ class _StepRecommendGoal extends StatelessWidget {
                     Text(
                       'Current intake',
                       style: TextStyle(
-                        fontSize: 15,
-                        fontWeight: FontWeight.w700,
-                        color: Colors.grey.shade700,
+                        fontSize: 18,
+                        fontWeight: FontWeight.w800,
+                        color: Colors.grey.shade800,
                       ),
                     ),
                     const SizedBox(height: 4),
@@ -1486,8 +1485,8 @@ class _StepRecommendGoal extends StatelessWidget {
                       const Text(
                         'Your goal statement',
                         style: TextStyle(
-                          fontSize: 15,
-                          fontWeight: FontWeight.w700,
+                          fontSize: 18,
+                          fontWeight: FontWeight.w800,
                           color: _brand,
                         ),
                       ),
@@ -1580,8 +1579,8 @@ class _StepDone extends StatelessWidget {
               Text(
                 'Target: ${chosen.servingLabel} (Score ${chosen.score})',
                 style: TextStyle(
-                  fontSize: 16,
-                  fontWeight: FontWeight.w700,
+                  fontSize: 18,
+                  fontWeight: FontWeight.w800,
                   color: chosen.color,
                 ),
               ),
@@ -1704,10 +1703,11 @@ class _BigNavCard extends StatelessWidget {
                     const SizedBox(height: 2),
                     Text(
                       subtitle,
-                      style: TextStyle(
-                        fontSize: 15,
-                        color: Colors.grey.shade700,
-                        fontWeight: FontWeight.w500,
+                      style: const TextStyle(
+                        fontSize: 18,
+                        height: 1.35,
+                        color: Color(0xFF3E5A68),
+                        fontWeight: FontWeight.w600,
                       ),
                     ),
                   ],

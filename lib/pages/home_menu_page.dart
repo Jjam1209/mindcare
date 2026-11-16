@@ -171,7 +171,13 @@ class _HomeMenuPageState extends State<HomeMenuPage> {
 
     return Scaffold(
       appBar: AppBar(
-        title: Text(L10n.of().assessmentMenu),
+        title: Text(
+          L10n.of().assessmentMenu,
+          style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 22),
+        ),
+        backgroundColor: Colors.white,
+        foregroundColor: const Color(0xFF14384F),
+        elevation: 0,
         automaticallyImplyLeading: true,
         leading: IconButton(
           icon: const Icon(Icons.arrow_back_rounded),
@@ -233,16 +239,7 @@ class _HomeMenuPageState extends State<HomeMenuPage> {
                 // Overlay to ensure content readability
                 Positioned.fill(
                   child: Container(
-                    decoration: BoxDecoration(
-                      gradient: LinearGradient(
-                        begin: Alignment.topCenter,
-                        end: Alignment.bottomCenter,
-                        colors: [
-                          Colors.black.withOpacity(0.20),
-                          Colors.black.withOpacity(0.30),
-                        ],
-                      ),
-                    ),
+                    color: const Color(0xFFF4F8FA).withValues(alpha: 0.88),
                   ),
                 ),
               ],

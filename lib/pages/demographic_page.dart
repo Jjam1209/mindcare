@@ -1538,8 +1538,8 @@ class _DemographicPageState extends State<DemographicPage> {
                                 Text(
                                   L10n.of().saving,
                                   style: TextStyle(
-                                    fontSize: 16,
-                                    fontWeight: FontWeight.w600,
+                                    fontSize: 20,
+                                    fontWeight: FontWeight.w800,
                                   ),
                                 ),
                               ],
@@ -1552,8 +1552,8 @@ class _DemographicPageState extends State<DemographicPage> {
                                 Text(
                                   L10n.of().saveAndContinue,
                                   style: TextStyle(
-                                    fontSize: 16,
-                                    fontWeight: FontWeight.w600,
+                                    fontSize: 20,
+                                    fontWeight: FontWeight.w800,
                                   ),
                                 ),
                               ],
@@ -1584,7 +1584,7 @@ class _GuideText extends StatelessWidget {
         style: Theme.of(context).textTheme.bodyLarge?.copyWith(
               color: Theme.of(context).colorScheme.onSurface.withOpacity(0.8),
               fontStyle: FontStyle.italic,
-              fontSize: 16,
+              fontSize: 18,
             ),
       ),
     );

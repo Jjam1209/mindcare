@@ -22,6 +22,7 @@ import 'coin_shop_page.dart';
 import 'food_examples_page.dart';
 import 'goal_recipes_page.dart';
 import 'goal_setting_page.dart';
+import 'track_page.dart';
 import '../data/mymindd_example_photos.dart';
 import '../data/mymindd_food_groups.dart';
 import '../data/mymindd_recipe_photos.dart';
@@ -229,7 +230,23 @@ class _HomePageState extends State<HomePage> with TickerProviderStateMixin {
                             end: 0.3,
                             child: _WelcomeHeader(),
                           ),
-                          const SizedBox(height: 20),
+                          const SizedBox(height: 16),
+                          _StaggeredReveal(
+                            controller: _revealController,
+                            start: 0.12,
+                            end: 0.4,
+                            child: _IslandTabPanel(
+                              canPredict: _canPredict,
+                            ),
+                          ),
+                          const SizedBox(height: 16),
+                          _StaggeredReveal(
+                            controller: _revealController,
+                            start: 0.16,
+                            end: 0.45,
+                            child: const _TodayCard(),
+                          ),
+                          const SizedBox(height: 16),
                           _StaggeredReveal(
                             controller: _revealController,
                             start: 0.2,
@@ -249,15 +266,6 @@ class _HomePageState extends State<HomePage> with TickerProviderStateMixin {
                             start: 0.3,
                             end: 0.6,
                             child: _RecentTestsSection(),
-                          ),
-                          const SizedBox(height: 20),
-                          _StaggeredReveal(
-                            controller: _revealController,
-                            start: 0.4,
-                            end: 0.75,
-                            child: _IslandTabPanel(
-                              canPredict: _canPredict,
-                            ),
                           ),
                           const SizedBox(height: 20),
                           _StaggeredReveal(
@@ -330,6 +338,47 @@ class _NextStep {
   final bool isAllDone;
   const _NextStep(
       {required this.label, required this.routeName, required this.isAllDone});
+}
+
+Future<bool> _confirmOpenTests(BuildContext context) async {
+  final yes = await showDialog<bool>(
+    context: context,
+    builder: (context) {
+      return AlertDialog(
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(22)),
+        title: Text(
+          L10n.of().t('Take the tests?', 'Ambil ujian?'),
+          style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w800),
+        ),
+        content: Text(
+          L10n.of().t(
+            'A new test can change the result already saved. Continue only if you mean to take the test.',
+            'Ujian baru boleh mengubah keputusan yang sudah disimpan. Teruskan hanya jika anda mahu mengambil ujian.',
+          ),
+          style: const TextStyle(fontSize: 18, height: 1.4, fontWeight: FontWeight.w600),
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(context, false),
+            child: Text(
+              L10n.of().cancel,
+              style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800),
+            ),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.pop(context, true),
+            style: FilledButton.styleFrom(
+              backgroundColor: const Color(0xFF3085B0),
+              minimumSize: const Size(128, 52),
+              textStyle: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800),
+            ),
+            child: Text(L10n.of().t('Continue', 'Teruskan')),
+          ),
+        ],
+      );
+    },
+  );
+  return yes == true;
 }
 
 class _HomeDrawer extends StatelessWidget {
@@ -508,7 +557,13 @@ class _HomeDrawer extends StatelessWidget {
                 _DrawerRow(
                   icon: Icons.psychology_rounded,
                   label: L10n.of().tests,
-                  onTap: () => _open(context, HomeMenuPage.routeName),
+                  onTap: () async {
+                    final navigator = Navigator.of(context);
+                    final yes = await _confirmOpenTests(context);
+                    if (!yes) return;
+                    navigator.pop();
+                    navigator.pushNamed(HomeMenuPage.routeName);
+                  },
                 ),
                 _DrawerRow(
                   icon: Icons.history_rounded,
@@ -1366,92 +1421,41 @@ class _IslandTabPanel extends StatelessWidget {
     return _buildHome(context);
   }
 
-  Widget _sectionShell({
-    required IconData headerIcon,
-    required Color headerIconBg,
-    required Color headerIconFg,
-    required String title,
-    required List<Widget> children,
-  }) {
-    return Container(
-      padding: const EdgeInsets.all(20),
-      decoration: BoxDecoration(
-        color: Colors.white,
-        borderRadius: BorderRadius.circular(24),
-        boxShadow: [
-          BoxShadow(
-            color: Colors.black.withValues(alpha: 0.08),
-            blurRadius: 20,
-            offset: const Offset(0, 10),
-          ),
-        ],
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Row(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Container(
-                padding: const EdgeInsets.all(12),
-                decoration: BoxDecoration(
-                  color: headerIconBg,
-                  borderRadius: BorderRadius.circular(12),
-                ),
-                child: Icon(headerIcon, color: headerIconFg, size: 28),
-              ),
-              const SizedBox(width: 16),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      title,
-                      style: const TextStyle(
-                        fontSize: 24,
-                        fontWeight: FontWeight.w800,
-                        color: Color(0xFF1A3A4A),
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-            ],
-          ),
-          const SizedBox(height: 20),
-          ...children,
-        ],
-      ),
-    );
-  }
-
   Widget _buildHome(BuildContext context) {
-    return _sectionShell(
-      headerIcon: Icons.flash_on_rounded,
-      headerIconBg: Colors.orange.shade50,
-      headerIconFg: Colors.orange.shade800,
-      title: L10n.of().quickActions,
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
       children: [
+        Text(
+          L10n.of().quickActions,
+          style: const TextStyle(
+            fontSize: 20,
+            fontWeight: FontWeight.w800,
+            color: Color(0xFF14384F),
+          ),
+        ),
+        const SizedBox(height: 10),
         GridView.count(
           crossAxisCount: 2,
           shrinkWrap: true,
           physics: const NeverScrollableScrollPhysics(),
-          crossAxisSpacing: 12,
-          mainAxisSpacing: 12,
-          childAspectRatio: 1.05,
+          crossAxisSpacing: 10,
+          mainAxisSpacing: 10,
+          childAspectRatio: 2.35,
           children: [
             _QuickActionCard(
-              icon: Icons.psychology,
+              icon: Icons.psychology_rounded,
               label: L10n.of().startTests,
-              color: Colors.blue,
-              onTap: () {
+              color: const Color(0xFF3085B0),
+              onTap: () async {
+                final yes = await _confirmOpenTests(context);
+                if (!yes || !context.mounted) return;
                 Navigator.pushNamed(context, HomeMenuPage.routeName);
               },
             ),
             _QuickActionCard(
               icon: Icons.flag_rounded,
-              label: 'Smart Goal',
-              color: Colors.teal,
+              label: L10n.of().t('Smart Goal', 'Matlamat SMART'),
+              color: const Color(0xFF3AA48F),
               onTap: () {
                 Navigator.pushReplacementNamed(
                   context,
@@ -1464,7 +1468,9 @@ class _IslandTabPanel extends StatelessWidget {
               label: canPredict
                   ? L10n.of().viewPrediction
                   : L10n.of().prediction,
-              color: canPredict ? Colors.green : Colors.grey,
+              color: canPredict
+                  ? const Color(0xFF2E7D4F)
+                  : const Color(0xFF8AA0AB),
               onTap: canPredict
                   ? () {
                       Navigator.pushNamed(context, PredictionPage.routeName);
@@ -1502,47 +1508,55 @@ class _QuickActionCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final enabled = onTap != null;
     return Material(
-      color: Colors.transparent,
+      color: Colors.white,
+      borderRadius: BorderRadius.circular(18),
       child: InkWell(
         onTap: onTap,
-        borderRadius: BorderRadius.circular(16),
+        borderRadius: BorderRadius.circular(18),
         child: Container(
-          padding: const EdgeInsets.all(16),
+          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
           decoration: BoxDecoration(
-            gradient: LinearGradient(
-              begin: Alignment.topLeft,
-              end: Alignment.bottomRight,
-              colors: [
-                color.withOpacity(0.1),
-                color.withOpacity(0.05),
-              ],
-            ),
-            borderRadius: BorderRadius.circular(16),
+            borderRadius: BorderRadius.circular(18),
             border: Border.all(
-              color: color.withOpacity(0.3),
-              width: 1.5,
+              color: enabled
+                  ? color.withValues(alpha: 0.35)
+                  : const Color(0xFFE4EEF3),
             ),
-          ),
-          child: Column(
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: [
-              Icon(
-                icon,
-                color: color,
-                size: 36,
+            boxShadow: [
+              BoxShadow(
+                color: const Color(0xFF14384F).withValues(alpha: 0.06),
+                blurRadius: 12,
+                offset: const Offset(0, 6),
               ),
-              const SizedBox(height: 10),
-              Text(
-                label,
-                style: TextStyle(
-                  fontSize: 18,
-                  height: 1.2,
-                  fontWeight: FontWeight.w800,
-                  color: color,
+            ],
+          ),
+          child: Row(
+            children: [
+              Container(
+                width: 40,
+                height: 40,
+                alignment: Alignment.center,
+                decoration: BoxDecoration(
+                  color: color.withValues(alpha: enabled ? 0.14 : 0.08),
+                  borderRadius: BorderRadius.circular(12),
                 ),
-                textAlign: TextAlign.center,
-                maxLines: 2,
+                child: Icon(icon, color: color, size: 24),
+              ),
+              const SizedBox(width: 8),
+              Expanded(
+                child: Text(
+                  label,
+                  style: TextStyle(
+                    fontSize: 17,
+                    height: 1.15,
+                    fontWeight: FontWeight.w800,
+                    color: enabled ? const Color(0xFF14384F) : color,
+                  ),
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                ),
               ),
             ],
           ),
@@ -2352,6 +2366,262 @@ class _QuoteItem {
     required this.icon,
     required this.color,
   });
+}
+
+/// Today's goal and whether food has been tracked.
+class _TodayCard extends StatefulWidget {
+  const _TodayCard();
+
+  @override
+  State<_TodayCard> createState() => _TodayCardState();
+}
+
+class _TodayCardState extends State<_TodayCard> {
+  String _goal = '';
+  bool _tracked = false;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final route = ModalRoute.of(context);
+    if (route == null || route.isCurrent) _load();
+  }
+
+  Future<void> _load() async {
+    final prefs = await SharedPreferences.getInstance();
+    if (!mounted) return;
+    final ic = ProgressState.icNumber ?? 'device';
+    final now = DateTime.now();
+    final month = now.month.toString().padLeft(2, '0');
+    final day = now.day.toString().padLeft(2, '0');
+    final tracked =
+        prefs.getString('mymindd_track_${ic}_${now.year}-$month-$day') != null;
+    final goal = (prefs.getString('smart_goal_text') ?? '').trim();
+    if (goal == _goal && tracked == _tracked) return;
+    setState(() {
+      _goal = goal;
+      _tracked = tracked;
+    });
+  }
+
+  String _dayLine(bool malay) {
+    final now = DateTime.now();
+    const en = [
+      'Monday',
+      'Tuesday',
+      'Wednesday',
+      'Thursday',
+      'Friday',
+      'Saturday',
+      'Sunday',
+    ];
+    const ms = [
+      'Isnin',
+      'Selasa',
+      'Rabu',
+      'Khamis',
+      'Jumaat',
+      'Sabtu',
+      'Ahad',
+    ];
+    const monthsEn = [
+      'Jan',
+      'Feb',
+      'Mar',
+      'Apr',
+      'May',
+      'Jun',
+      'Jul',
+      'Aug',
+      'Sep',
+      'Oct',
+      'Nov',
+      'Dec',
+    ];
+    const monthsMs = [
+      'Jan',
+      'Feb',
+      'Mac',
+      'Apr',
+      'Mei',
+      'Jun',
+      'Jul',
+      'Ogos',
+      'Sep',
+      'Okt',
+      'Nov',
+      'Dis',
+    ];
+    final name = (malay ? ms : en)[now.weekday - 1];
+    final month = (malay ? monthsMs : monthsEn)[now.month - 1];
+    return '$name, ${now.day} $month';
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final malay = Language.code == 'ms';
+    final tone = _tracked ? const Color(0xFF3AA48F) : const Color(0xFF3085B0);
+    final wash = _tracked ? const Color(0xFFE7F6F2) : const Color(0xFFE8F4FA);
+    return Container(
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(24),
+        border: Border.all(color: tone.withValues(alpha: 0.28)),
+        boxShadow: [
+          BoxShadow(
+            color: tone.withValues(alpha: 0.12),
+            blurRadius: 18,
+            offset: const Offset(0, 8),
+          ),
+        ],
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Container(
+            padding: const EdgeInsets.fromLTRB(16, 16, 16, 16),
+            decoration: BoxDecoration(
+              color: wash,
+              borderRadius: const BorderRadius.vertical(
+                top: Radius.circular(23),
+              ),
+            ),
+            child: Row(
+              children: [
+                Container(
+                  width: 72,
+                  height: 72,
+                  decoration: BoxDecoration(
+                    color: tone,
+                    shape: BoxShape.circle,
+                  ),
+                  child: Icon(
+                    _tracked
+                        ? Icons.check_rounded
+                        : Icons.restaurant_rounded,
+                    color: Colors.white,
+                    size: 38,
+                  ),
+                ),
+                const SizedBox(width: 14),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        malay ? 'Hari Ini' : 'Today',
+                        style: const TextStyle(
+                          fontSize: 18,
+                          fontWeight: FontWeight.w800,
+                          color: Color(0xFF5A6F7C),
+                        ),
+                      ),
+                      Text(
+                        _dayLine(malay),
+                        style: const TextStyle(
+                          fontSize: 22,
+                          height: 1.15,
+                          fontWeight: FontWeight.w800,
+                          color: Color(0xFF14384F),
+                        ),
+                      ),
+                      const SizedBox(height: 6),
+                      Container(
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 12,
+                          vertical: 6,
+                        ),
+                        decoration: BoxDecoration(
+                          color: Colors.white,
+                          borderRadius: BorderRadius.circular(20),
+                        ),
+                        child: Text(
+                          _tracked
+                              ? (malay ? 'Sudah direkod' : 'Recorded')
+                              : (malay ? 'Belum direkod' : 'Not recorded yet'),
+                          style: TextStyle(
+                            fontSize: 18,
+                            fontWeight: FontWeight.w800,
+                            color: tone,
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ],
+            ),
+          ),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 14, 16, 16),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    const Icon(
+                      Icons.flag_rounded,
+                      color: Color(0xFF3AA48F),
+                      size: 26,
+                    ),
+                    const SizedBox(width: 8),
+                    Expanded(
+                      child: Text(
+                        _goal.isEmpty
+                            ? (malay
+                                ? 'Tetapkan matlamat SMART, kemudian rekod makanan hari ini.'
+                                : 'Set a SMART goal, then record today’s food.')
+                            : _goal,
+                        style: const TextStyle(
+                          fontSize: 18,
+                          height: 1.35,
+                          fontWeight: FontWeight.w700,
+                          color: Color(0xFF14384F),
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+                const SizedBox(height: 14),
+                FilledButton.icon(
+                  onPressed: () {
+                    Navigator.pushReplacementNamed(
+                      context,
+                      TrackPage.routeName,
+                    );
+                  },
+                  icon: Icon(
+                    _tracked
+                        ? Icons.visibility_rounded
+                        : Icons.edit_note_rounded,
+                    size: 26,
+                  ),
+                  label: Text(
+                    _tracked
+                        ? (malay ? 'Lihat rekod' : 'See today’s record')
+                        : (malay ? 'Rekod hari ini' : 'Record today'),
+                  ),
+                  style: FilledButton.styleFrom(
+                    backgroundColor: tone,
+                    foregroundColor: Colors.white,
+                    minimumSize: const Size.fromHeight(58),
+                    textStyle: const TextStyle(
+                      fontSize: 20,
+                      fontWeight: FontWeight.w800,
+                    ),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(16),
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
 }
 
 /// Home block under Quick Actions.

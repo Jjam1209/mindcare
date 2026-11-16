@@ -6,6 +6,7 @@ import '../data/mymindd_recipe_photos.dart';
 import '../data/mymindd_sheet_recipe_text.dart';
 import '../data/mymindd_sheet_recipes.dart';
 import '../services/mymindd_plan_store.dart';
+import '../services/mymindd_share.dart';
 import '../utils/l10n.dart';
 import '../widgets/fill_later_box.dart';
 import '../widgets/goal_ui.dart';
@@ -79,17 +80,36 @@ class _RecipeDetailPageState extends State<RecipeDetailPage> {
     );
   }
 
-  Future<void> _copyShare() async {
-    await Clipboard.setData(
-      const ClipboardData(text: MyMinddPhrases.recipeShare),
+  Future<void> _shareRecipe(SheetRecipe recipe) async {
+    final opened = await openMinddShare(
+      recipeShareText(recipe),
+      subject: recipe.title,
+      title: L10n.of().t('Share this recipe', 'Kongsi resepi ini'),
     );
+    if (opened || !mounted) return;
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(
+        content: Text(
+          L10n.of().t(
+            'Could not open sharing. Use Copy instead.',
+            'Perkongsian tidak dapat dibuka. Guna Salin.',
+          ),
+          style: const TextStyle(fontSize: 18),
+        ),
+        behavior: SnackBarBehavior.floating,
+      ),
+    );
+  }
+
+  Future<void> _copyShare(SheetRecipe recipe) async {
+    await Clipboard.setData(ClipboardData(text: recipeShareText(recipe)));
     if (!mounted) return;
     ScaffoldMessenger.of(context).showSnackBar(
       SnackBar(
         content: Text(
           L10n.of().t(
-            'Share line copied. Paste it in your message.',
-            'Ayat perkongsian disalin. Tampal dalam mesej anda.',
+            'Message copied. Paste it where you want to send it.',
+            'Mesej disalin. Tampal di tempat anda mahu hantar.',
           ),
           style: const TextStyle(fontSize: 18),
         ),
@@ -221,16 +241,9 @@ class _RecipeDetailPageState extends State<RecipeDetailPage> {
                   color: GoalUi.brand,
                   onPressed: () => _addToList(recipe),
                 ),
-                const SizedBox(height: 10),
-                _action(
-                  icon: Icons.ios_share_rounded,
-                  label: L10n.of().t('Copy share line', 'Salin ayat perkongsian'),
-                  color: GoalUi.accent,
-                  onPressed: _copyShare,
-                ),
-                const SizedBox(height: 12),
-                Text(MyMinddPhrases.recipeShare, style: GoalUi.bodyStrong),
                 const SizedBox(height: 16),
+                _shareCard(recipe),
+                const SizedBox(height: 8),
                 TextButton(
                   onPressed: () {
                     Navigator.pushNamed(context, ShoppingListPage.routeName);
@@ -583,6 +596,90 @@ class _RecipeDetailPageState extends State<RecipeDetailPage> {
                   ),
                 ),
               ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget _shareCard(SheetRecipe recipe) {
+    return Container(
+      width: double.infinity,
+      padding: const EdgeInsets.fromLTRB(18, 18, 18, 14),
+      decoration: GoalUi.cardBox(border: const Color(0xFFD7E8F0)),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              Container(
+                width: 52,
+                height: 52,
+                alignment: Alignment.center,
+                decoration: BoxDecoration(
+                  color: GoalUi.accent.withValues(alpha: 0.14),
+                  borderRadius: BorderRadius.circular(16),
+                ),
+                child: const Icon(
+                  Icons.ios_share_rounded,
+                  color: GoalUi.accent,
+                  size: 28,
+                ),
+              ),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Text(
+                  L10n.of().t('Send this recipe', 'Hantar resepi ini'),
+                  style: const TextStyle(
+                    fontSize: 22,
+                    height: 1.25,
+                    fontWeight: FontWeight.w800,
+                    color: GoalUi.ink,
+                  ),
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 14),
+          const Text(
+            MyMinddPhrases.recipeShare,
+            style: TextStyle(
+              fontSize: 20,
+              height: 1.35,
+              fontWeight: FontWeight.w800,
+              color: GoalUi.ink,
+            ),
+          ),
+          const SizedBox(height: 8),
+          Text(
+            L10n.of().t(
+              'Your family also gets the name, ingredients, and steps of this recipe.',
+              'Keluarga anda juga menerima nama, bahan, dan cara resepi ini.',
+            ),
+            style: GoalUi.body,
+          ),
+          const SizedBox(height: 16),
+          _action(
+            icon: Icons.ios_share_rounded,
+            label: L10n.of().t('Share this recipe', 'Kongsi resepi ini'),
+            color: GoalUi.accent,
+            onPressed: () => _shareRecipe(recipe),
+          ),
+          const SizedBox(height: 4),
+          SizedBox(
+            width: double.infinity,
+            child: TextButton.icon(
+              onPressed: () => _copyShare(recipe),
+              icon: const Icon(Icons.copy_rounded, size: 22),
+              label: Text(
+                L10n.of().t('Copy', 'Salin'),
+                style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800),
+              ),
+              style: TextButton.styleFrom(
+                foregroundColor: GoalUi.brand,
+                minimumSize: const Size.fromHeight(52),
+              ),
             ),
           ),
         ],

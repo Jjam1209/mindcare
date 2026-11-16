@@ -100,21 +100,21 @@ class _GoalRecipesPageState extends State<GoalRecipesPage>
               await Navigator.pushNamed(context, SavedRecipesPage.routeName);
               _loadSaved();
             },
-            icon: const Icon(Icons.favorite_border),
+            icon: const Icon(Icons.favorite_border, size: 28),
           ),
           IconButton(
             tooltip: 'Shopping list',
             onPressed: () {
               Navigator.pushNamed(context, ShoppingListPage.routeName);
             },
-            icon: const Icon(Icons.shopping_cart_outlined),
+            icon: const Icon(Icons.shopping_cart_outlined, size: 28),
           ),
           IconButton(
             tooltip: 'Meal reminder',
             onPressed: () {
               Navigator.pushNamed(context, MealReminderPage.routeName);
             },
-            icon: const Icon(Icons.alarm_outlined),
+            icon: const Icon(Icons.alarm_outlined, size: 28),
           ),
         ],
         bottom: PreferredSize(
@@ -332,7 +332,7 @@ class _GoalRecipesPageState extends State<GoalRecipesPage>
                                     color: Colors.white,
                                     child: Image.asset(
                                       hero,
-                                      height: 180,
+                                      height: 220,
                                       width: double.infinity,
                                       fit: weekly == null
                                           ? BoxFit.contain
@@ -353,7 +353,7 @@ class _GoalRecipesPageState extends State<GoalRecipesPage>
                                       Text(
                                         r.title,
                                         style: const TextStyle(
-                                          fontSize: 20,
+                                          fontSize: 22,
                                           fontWeight: FontWeight.w800,
                                           color: GoalUi.ink,
                                           height: 1.25,
@@ -362,14 +362,25 @@ class _GoalRecipesPageState extends State<GoalRecipesPage>
                                       const SizedBox(height: 10),
                                       Row(
                                         children: [
-                                          Icon(Icons.restaurant_menu,
-                                              size: 19,
-                                              color: Colors.grey.shade700),
-                                          const SizedBox(width: 4),
-                                          Expanded(
-                                            child: Text(
-                                              r.mealLabel,
-                                              style: GoalUi.body,
+                                          Flexible(
+                                            child: Container(
+                                              padding: const EdgeInsets.symmetric(
+                                                horizontal: 12,
+                                                vertical: 8,
+                                              ),
+                                              decoration: BoxDecoration(
+                                                color: const Color(0xFFE8F4FA),
+                                                borderRadius:
+                                                    BorderRadius.circular(14),
+                                              ),
+                                              child: Text(
+                                                r.mealLabel,
+                                                style: const TextStyle(
+                                                  fontSize: 18,
+                                                  fontWeight: FontWeight.w800,
+                                                  color: GoalUi.brand,
+                                                ),
+                                              ),
                                             ),
                                           ),
                                           IconButton(
@@ -393,8 +404,11 @@ class _GoalRecipesPageState extends State<GoalRecipesPage>
                                               liked
                                                   ? Icons.favorite
                                                   : Icons.favorite_border,
-                                              color: Colors.red.shade600,
-                                              size: 28,
+                                              color: const Color(0xFFE2556A),
+                                              size: 32,
+                                            ),
+                                            style: IconButton.styleFrom(
+                                              minimumSize: const Size(56, 56),
                                             ),
                                           ),
                                         ],

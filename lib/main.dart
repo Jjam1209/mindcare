@@ -123,14 +123,14 @@ class _MyAppState extends State<MyApp> {
               titleMedium: const TextStyle(
                   fontSize: 20, fontWeight: FontWeight.w600, height: 1.3),
               bodyLarge: const TextStyle(fontSize: 18, height: 1.5),
-              bodyMedium: const TextStyle(fontSize: 16, height: 1.5),
+              bodyMedium: const TextStyle(fontSize: 18, height: 1.45),
               labelLarge:
                   const TextStyle(fontSize: 18, fontWeight: FontWeight.w600),
             ),
         inputDecorationTheme: const InputDecorationTheme(
-          contentPadding: EdgeInsets.symmetric(vertical: 16, horizontal: 14),
+          contentPadding: EdgeInsets.symmetric(vertical: 18, horizontal: 16),
           floatingLabelBehavior: FloatingLabelBehavior.auto,
-          labelStyle: TextStyle(fontSize: 16),
+          labelStyle: TextStyle(fontSize: 18, fontWeight: FontWeight.w700),
         ),
         filledButtonTheme: FilledButtonThemeData(
           style: FilledButton.styleFrom(

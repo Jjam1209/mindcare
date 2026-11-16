@@ -307,13 +307,36 @@ class _TrackPageState extends State<TrackPage> {
                   padding: EdgeInsets.all(24),
                   child: Center(child: CircularProgressIndicator()),
                 )
-              else
-                ...MyMinddFoodGroup.all.map(_groupCard),
+              else ...[
+                _sectionLabel(L10n.of().t('Eat more', 'Makan lebih')),
+                ...MyMinddFoodGroup.all
+                    .where((group) => group.goalType == FoodGoalType.eatMore)
+                    .map(_groupCard),
+                const SizedBox(height: 8),
+                _sectionLabel(L10n.of().t('Eat less', 'Makan kurang')),
+                ...MyMinddFoodGroup.all
+                    .where((group) => group.goalType == FoodGoalType.limit)
+                    .map(_groupCard),
+              ],
             ],
             ),
           ),
           const MainBottomNav(currentIndex: 2),
         ],
+      ),
+    );
+  }
+
+  Widget _sectionLabel(String text) {
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 10, top: 4),
+      child: Text(
+        text,
+        style: const TextStyle(
+          fontSize: 22,
+          fontWeight: FontWeight.w800,
+          color: _ink,
+        ),
       ),
     );
   }
@@ -324,14 +347,25 @@ class _TrackPageState extends State<TrackPage> {
         ? L10n.of().t('servings a day', 'hidangan sehari')
         : L10n.of().t('servings a week', 'hidangan seminggu');
     final selected = value.round();
+    final eatMore = group.goalType == FoodGoalType.eatMore;
 
     return Container(
       margin: const EdgeInsets.only(bottom: 14),
-      padding: const EdgeInsets.fromLTRB(16, 16, 12, 12),
+      padding: const EdgeInsets.fromLTRB(16, 16, 12, 8),
       decoration: BoxDecoration(
         color: Colors.white,
         borderRadius: BorderRadius.circular(22),
-        border: Border.all(color: const Color(0xFFE4EEF3)),
+        border: Border.all(
+          color: eatMore ? const Color(0xFFD7EBE4) : const Color(0xFFF3D5D5),
+        ),
+        boxShadow: [
+          BoxShadow(
+            color: (eatMore ? _accent : const Color(0xFFC62828))
+                .withValues(alpha: 0.08),
+            blurRadius: 16,
+            offset: const Offset(0, 8),
+          ),
+        ],
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -427,7 +461,7 @@ class _TrackPageState extends State<TrackPage> {
         onTap: onTap,
         borderRadius: BorderRadius.circular(16),
         child: SizedBox(
-          height: 58,
+          height: 64,
           child: Center(
             child: Text(
               '$stop',
