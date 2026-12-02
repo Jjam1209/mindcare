@@ -1,16 +1,16 @@
-# mci_app
+# MINDCARE
 
-A new Flutter project.
+This is the Flutter app. The step-by-step setup for a new Windows computer is in [README.txt](README.txt).
 
-## Getting Started
+Short version, after Git, Flutter, and Android Studio are installed:
 
-This project is a starting point for a Flutter application.
+```powershell
+cd $env:USERPROFILE\Documents
+git clone https://github.com/Jjam1209/mindcare.git
+cd mindcare
+flutter pub get
+flutter devices
+flutter run
+```
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+The first build can take 10 to 20 minutes. Leave the PowerShell window open while the app is running.
