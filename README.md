@@ -2,7 +2,9 @@
 
 This is the Flutter app. The step-by-step setup for a new Windows computer is in [README.txt](README.txt).
 
-Short version, after Git, Flutter, and Android Studio are installed:
+Also install Visual Studio Code from https://code.visualstudio.com/ and add the Flutter extension.
+
+Short version, after Git, Flutter, Android Studio, and Visual Studio Code are installed:
 
 ```powershell
 cd $env:USERPROFILE\Documents

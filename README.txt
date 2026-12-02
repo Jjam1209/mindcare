@@ -4,7 +4,7 @@ MINDCARE — how to download and run this app from zero
 This guide is for a Windows computer. Type each command in PowerShell.
 Press Enter after every command. Wait until it finishes before typing the next one.
 
-You only do parts 1 to 4 once. After that, start from part 5.
+You only do parts 1 to 5 once. After that, start from part 6.
 
 
 1. Install Git
@@ -87,9 +87,34 @@ The app runs on an Android phone or an Android emulator. Android Studio supplies
 
    You want a check mark next to Flutter and next to Android toolchain.
    A message about Visual Studio, Chrome, or a connected device can wait. Those are not required to run this app on Android.
+   Visual Studio here is not Visual Studio Code. Install Visual Studio Code in the next part.
 
 
-4. Make a phone you can run on
+4. Install Visual Studio Code
+-----------------------------
+
+Install this before you download the project. It is the editor you use to read and change the code.
+
+1. Open this page:
+
+   https://code.visualstudio.com/
+
+2. Download the Windows installer and run it. Keep the default choices.
+
+   Or, in PowerShell, type:
+
+   winget install --id Microsoft.VisualStudioCode -e
+
+3. Open Visual Studio Code.
+
+4. On the left, click the Extensions icon, the four squares.
+   Search for Flutter and install the extension named Flutter, published by Dart Code.
+   That install also adds the Dart extension. If it asks you to reload, reload.
+
+5. Leave Visual Studio Code open. You will open this project in it after the download step.
+
+
+5. Make a phone you can run on
 ------------------------------
 
 Use one of these. An emulator is easier if you do not have an Android phone.
@@ -115,7 +140,7 @@ Real Android phone:
 7. Keep the phone unlocked.
 
 
-5. Download this project
+6. Download this project
 ------------------------
 
 1. In PowerShell, go to your Documents folder. Type:
@@ -141,8 +166,18 @@ Real Android phone:
 
    Wait until it says Got dependencies, or until it finishes with no error.
 
+5. Open the project in Visual Studio Code. In the menu, click File, then Open Folder.
+   Choose:
 
-6. Run the app
+   C:\Users\YOUR_WINDOWS_NAME\Documents\mindcare
+
+   Replace YOUR_WINDOWS_NAME with the name you use to sign in to Windows.
+   You can also type this in PowerShell, from inside the mindcare folder:
+
+   code .
+
+
+7. Run the app
 --------------
 
 1. See which phones Flutter can see. Type:
@@ -168,7 +203,7 @@ Real Android phone:
    flutter run -d emulator-5554
 
 
-7. While the app is running
+8. While the app is running
 ---------------------------
 
 These keys work in the same PowerShell window. Do not type them into the app.
@@ -186,7 +221,7 @@ These keys work in the same PowerShell window. Do not type them into the app.
    Stops the app and frees the phone.
 
 
-8. If a command fails
+9. If a command fails
 ---------------------
 
 Read the last lines of the error, then try these in order.
@@ -216,10 +251,10 @@ Then run:
    flutter doctor
 
 
-9. Later days
--------------
+10. Later days
+--------------
 
-You do not install Git, Flutter, or Android Studio again.
+You do not install Git, Flutter, Android Studio, or Visual Studio Code again.
 
 1. Open PowerShell.
 2. Type:
